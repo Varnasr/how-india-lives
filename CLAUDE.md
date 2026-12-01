@@ -22,7 +22,7 @@ produces no diff, which is what lets CI use it as a staleness gate.
 
 ## Two data files, two completely different jobs
 
-- **`data/maps.json`** is a catalogue of 259 PNGs. It carries no per-state
+- **`data/maps.json`** is a catalogue of 262 PNGs. It carries no per-state
   numbers at all, only metadata and prose. **205 of them were produced outside
   this repository**, from sources this repository does not hold, and cannot be
   regenerated here.
@@ -279,7 +279,7 @@ of them throwing:
   passed the array index as the `hidden` argument, so cards two and three got
   `hidden-card`. Each theme showed its lead map and one card.
 - **A search could count results it did not show.** A matching card behind
-  "Show all" stayed `display: none`, so "2 of 259 maps" sat above an empty
+  "Show all" stayed `display: none`, so "2 of 262 maps" sat above an empty
   page. `applyFilters()` sets `body.filtering`, which lifts the collapse, and
   hides a theme with no match.
 
@@ -369,7 +369,7 @@ substitutes for each other, and this repository is the argument for that.
   never see it. A check pins that both data files are still in `PRECACHE`, so
   removing one has to be deliberate.
 - **Counts are written in prose in three places**: `scripts/build_map_pages.py`
-  ("All 259 maps" in the page footer), `data/README.md` and `README.md`. All
+  ("All 262 maps" in the page footer), `data/README.md` and `README.md`. All
   three are pinned against the actual lengths. `index.html`, `stories.html`,
   `methodology.html` and `explore.html` carry the number too, in titles, Open
   Graph tags and the JSON-LD block, and nothing pins those.

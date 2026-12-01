@@ -1,0 +1,266 @@
+{
+ "source": "PRS Legislative Research, The Constitution (132nd Amendment) Bill, 2026, Annexure Table 1",
+ "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+ "retrieved": "2026-12-01",
+ "totals": {
+  "current": 543,
+  "bill": 824,
+  "proj_2027": 553,
+  "scaled_824": 821,
+  "gap": 3
+ },
+ "states": {
+  "Andaman and Nicobar": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Andhra Pradesh": {
+   "current": 25,
+   "bill": 38,
+   "proj_2027": 20,
+   "scaled_824": 30,
+   "gap": 8
+  },
+  "Arunachal Pradesh": {
+   "current": 2,
+   "bill": 3,
+   "proj_2027": 2,
+   "scaled_824": 3,
+   "gap": 0
+  },
+  "Assam": {
+   "current": 14,
+   "bill": 21,
+   "proj_2027": 14,
+   "scaled_824": 21,
+   "gap": 0
+  },
+  "Bihar": {
+   "current": 40,
+   "bill": 60,
+   "proj_2027": 50,
+   "scaled_824": 75,
+   "gap": -15
+  },
+  "Chandigarh": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Chhattisgarh": {
+   "current": 11,
+   "bill": 17,
+   "proj_2027": 12,
+   "scaled_824": 18,
+   "gap": -1
+  },
+  "Dadra and Nagar Haveli and Daman and Diu": {
+   "current": 2,
+   "bill": 3,
+   "proj_2027": 2,
+   "scaled_824": 3,
+   "gap": 0
+  },
+  "Delhi": {
+   "current": 7,
+   "bill": 11,
+   "proj_2027": 9,
+   "scaled_824": 13,
+   "gap": -2
+  },
+  "Goa": {
+   "current": 2,
+   "bill": 3,
+   "proj_2027": 2,
+   "scaled_824": 3,
+   "gap": 0
+  },
+  "Gujarat": {
+   "current": 26,
+   "bill": 39,
+   "proj_2027": 28,
+   "scaled_824": 42,
+   "gap": -3
+  },
+  "Haryana": {
+   "current": 10,
+   "bill": 15,
+   "proj_2027": 12,
+   "scaled_824": 18,
+   "gap": -3
+  },
+  "Himachal Pradesh": {
+   "current": 4,
+   "bill": 6,
+   "proj_2027": 3,
+   "scaled_824": 4,
+   "gap": 2
+  },
+  "Jammu and Kashmir": {
+   "current": 5,
+   "bill": 8,
+   "proj_2027": 5,
+   "scaled_824": 7,
+   "gap": 1
+  },
+  "Jharkhand": {
+   "current": 14,
+   "bill": 21,
+   "proj_2027": 16,
+   "scaled_824": 24,
+   "gap": -3
+  },
+  "Karnataka": {
+   "current": 28,
+   "bill": 42,
+   "proj_2027": 26,
+   "scaled_824": 39,
+   "gap": 3
+  },
+  "Kerala": {
+   "current": 20,
+   "bill": 30,
+   "proj_2027": 14,
+   "scaled_824": 21,
+   "gap": 9
+  },
+  "Ladakh": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Lakshadweep": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Madhya Pradesh": {
+   "current": 29,
+   "bill": 44,
+   "proj_2027": 34,
+   "scaled_824": 51,
+   "gap": -7
+  },
+  "Maharashtra": {
+   "current": 48,
+   "bill": 72,
+   "proj_2027": 49,
+   "scaled_824": 73,
+   "gap": -1
+  },
+  "Manipur": {
+   "current": 2,
+   "bill": 3,
+   "proj_2027": 2,
+   "scaled_824": 3,
+   "gap": 0
+  },
+  "Meghalaya": {
+   "current": 2,
+   "bill": 3,
+   "proj_2027": 2,
+   "scaled_824": 3,
+   "gap": 0
+  },
+  "Mizoram": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Nagaland": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Odisha": {
+   "current": 21,
+   "bill": 32,
+   "proj_2027": 18,
+   "scaled_824": 27,
+   "gap": 5
+  },
+  "Puducherry": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Punjab": {
+   "current": 13,
+   "bill": 20,
+   "proj_2027": 12,
+   "scaled_824": 18,
+   "gap": 2
+  },
+  "Rajasthan": {
+   "current": 25,
+   "bill": 38,
+   "proj_2027": 32,
+   "scaled_824": 48,
+   "gap": -10
+  },
+  "Sikkim": {
+   "current": 1,
+   "bill": 2,
+   "proj_2027": 1,
+   "scaled_824": 1,
+   "gap": 1
+  },
+  "Tamil Nadu": {
+   "current": 39,
+   "bill": 59,
+   "proj_2027": 29,
+   "scaled_824": 43,
+   "gap": 16
+  },
+  "Telangana": {
+   "current": 17,
+   "bill": 26,
+   "proj_2027": 15,
+   "scaled_824": 22,
+   "gap": 4
+  },
+  "Tripura": {
+   "current": 2,
+   "bill": 3,
+   "proj_2027": 2,
+   "scaled_824": 3,
+   "gap": 0
+  },
+  "Uttar Pradesh": {
+   "current": 80,
+   "bill": 120,
+   "proj_2027": 92,
+   "scaled_824": 137,
+   "gap": -17
+  },
+  "Uttarakhand": {
+   "current": 5,
+   "bill": 8,
+   "proj_2027": 5,
+   "scaled_824": 7,
+   "gap": 1
+  },
+  "West Bengal": {
+   "current": 42,
+   "bill": 63,
+   "proj_2027": 38,
+   "scaled_824": 57,
+   "gap": 6
+  }
+ }
+}

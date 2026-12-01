@@ -46,7 +46,7 @@ def served_url(map_id):
 
 # The look of these pages lives in assets/site.css (the .mp rules), shared with
 # the rest of the site. The template carries structure only, so a change to the
-# design is one stylesheet and no regeneration of 259 files.
+# design is one stylesheet and no regeneration of 262 files.
 HEAD_COMMON = """<meta name="theme-color" content="#F8F6F1">
 <link href="https://www.impactmojo.in/assets/images/favicon.png" rel="icon" type="image/png">
 <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -152,7 +152,7 @@ def page(m, interactive_id, prev=None, nxt=None):
         <div class="mp-actions">
           <a class="mp-btn primary" href="/index.html#map/{id}">Open in the interactive atlas <span aria-hidden="true">&rarr;</span></a>
           {interactive_btn}
-          <a class="mp-btn" href="/m/index.html">All 259 maps</a>
+          <a class="mp-btn" href="/m/index.html">All 262 maps</a>
         </div>
       </section>
     </div>
@@ -223,8 +223,8 @@ def index_page(maps):
         blocks.append('<section id="%s"><h2>%s <small>%d maps</small></h2><ul>%s</ul></section>' % (esc(sec), esc(title), len(items), lis))
     return ("""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>All 259 maps | How India Lives | ImpactMojo</title>
-<meta name="description" content="A complete, browsable index of all 259 state-level maps of India across demography, health, gender, economy, education, environment and more.">
+<title>All 262 maps | How India Lives | ImpactMojo</title>
+<meta name="description" content="A complete, browsable index of all 262 state-level maps of India across demography, health, gender, economy, education, environment and more.">
 <link rel="canonical" href="{base}/m/index.html">
 """ + HEAD_COMMON + """
 <style>*{{margin:0;padding:0;box-sizing:border-box}}</style>
@@ -233,7 +233,7 @@ def index_page(maps):
 <body>
 <div id="im-common-header"></div>
 <main class="mp mp-index">
-  <h1>All 259 maps</h1>
+  <h1>All 262 maps</h1>
   <p class="mp-lead lead">Every state-level map in the atlas, by theme. Open the <a href="/index.html">interactive gallery</a> to search and filter.</p>
   {blocks}
 </main>

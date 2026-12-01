@@ -1982,5 +1982,68 @@
       "municipal solid waste",
       "environment"
     ]
+  },
+  {
+    "id": "X300",
+    "indicator": "ls_seats_bill",
+    "section": "democracy",
+    "file": "X300_Lok_Sabha_seats_under_the_132nd_Amendment_Bill.png",
+    "title": "Lok Sabha seats under the 132nd Amendment Bill",
+    "eyebrow": "HOW INDIA LIVES  ·  DEMOCRACY: SEATS",
+    "subtitle": "Seats per state and union territory if the Bill of 30 November 2026 is passed: today's seats plus 50 per cent.\n824 seats against 543 today. No vote had been held when this was made.",
+    "callout_note": "Lok Sabha seats for {state} under the Bill",
+    "decimals": 0,
+    "takeaway": "The Constitution (132nd Amendment) Bill, introduced on 30 November 2026, raises the Lok Sabha from 543 to 824 seats by adding half to every state and union territory, and freezes each state's share of seats until 2051. Uttar Pradesh would have 120 seats, Maharashtra 72, West Bengal 63, Bihar 60 and Tamil Nadu 59. Seven small units with one seat today (Mizoram, Nagaland, Sikkim, the Andaman and Nicobar Islands, Chandigarh, Puducherry and Lakshadweep) would have two.",
+    "policy": "These are PRS Legislative Research's figures for the Bill as introduced, not an enacted law. No vote had been held on 1 December 2026, and the Delimitation Commission the Bill creates would settle the final numbers and redraw the constituencies inside each state on the 2011 Census. Because every share is kept, a state's share of seats stays where the 1971 Census put it.",
+    "takeaway_hi": "30 नवंबर 2026 को पेश संविधान (132वां संशोधन) विधेयक हर राज्य और केंद्रशासित प्रदेश की सीटों में आधी वृद्धि कर लोकसभा को 543 से 824 सीटों तक ले जाता है और 2051 तक राज्यों का हिस्सा स्थिर रखता है। उत्तर प्रदेश के पास 120, महाराष्ट्र के 72, पश्चिम बंगाल के 63, बिहार के 60 और तमिलनाडु के 59 सीटें होंगी। यह कानून नहीं, विधेयक है और इस पर मतदान नहीं हुआ था।",
+    "title_hi": "132वें संशोधन विधेयक के अंतर्गत लोकसभा सीटें",
+    "tags": [
+      "delimitation",
+      "Lok Sabha",
+      "132nd Amendment",
+      "seats"
+    ]
+  },
+  {
+    "id": "X301",
+    "indicator": "ls_seats_gap",
+    "section": "democracy",
+    "file": "X301_Seats_above_or_below_a_2027_population_allocation.png",
+    "title": "Seats above or below a 2027-population allocation",
+    "eyebrow": "HOW INDIA LIVES  ·  DEMOCRACY: SEATS",
+    "subtitle": "Seats under the Bill minus the same 824 shared out by projected 2027 population (PRS scenario).\nA positive figure is more seats than the population share; a negative figure is fewer.",
+    "callout_note": "seats under the Bill minus a 2027-population share in {state}",
+    "decimals": 0,
+    "takeaway": "Against the same 824 seats shared by projected 2027 population, the Bill gives Tamil Nadu 16 more seats (59 against 43), Kerala 9 more, Andhra Pradesh 8 more, West Bengal 6 more and Odisha 5 more. It gives Uttar Pradesh 17 fewer (120 against 137), Bihar 15 fewer, Rajasthan 10 fewer and Madhya Pradesh 7 fewer. Of the 36 states and territories, 10 receive fewer seats than the population share, 19 receive more and 7 receive the same.",
+    "policy": "The 2027 population is a projection by the National Commission on Population, used by PRS as a stand-in because the Census 2027, with its reference date of 1 March 2027, has not reported. The map is a scenario and not a result. PRS leaves the four states under 60 lakh people (Arunachal Pradesh, Goa, Manipur and Meghalaya) at their current seats in that scenario. The differences add to +3 because each state is rounded.",
+    "takeaway_hi": "उन्हीं 824 सीटों को अनुमानित 2027 जनसंख्या के अनुसार बाँटने की तुलना में विधेयक तमिलनाडु को 16 सीटें अधिक (59 बनाम 43), केरल को 9, आंध्र प्रदेश को 8, पश्चिम बंगाल को 6 और ओडिशा को 5 अधिक देता है। उत्तर प्रदेश को 17 कम (120 बनाम 137), बिहार को 15, राजस्थान को 10 और मध्य प्रदेश को 7 कम मिलती हैं।",
+    "title_hi": "2027 की जनसंख्या आधारित आवंटन से अधिक या कम सीटें",
+    "tags": [
+      "delimitation",
+      "Lok Sabha",
+      "population",
+      "federalism"
+    ]
+  },
+  {
+    "id": "X302",
+    "indicator": "ls_people_per_seat",
+    "section": "democracy",
+    "file": "X302_People_per_Lok_Sabha_seat_today.png",
+    "title": "People per Lok Sabha seat today",
+    "eyebrow": "HOW INDIA LIVES  ·  DEMOCRACY: SEATS",
+    "subtitle": "2024 projected population in lakh divided by each state's 543-seat allocation, which rests on the 1971 Census.\nIndia: 25.9 lakh people per seat.",
+    "callout_note": "lakh people for each Lok Sabha seat in {state}",
+    "decimals": 1,
+    "takeaway": "One Lok Sabha seat stands for 25.9 lakh people on average, but for 32.9 lakh in Rajasthan, 32.3 in Bihar, 31.3 in Delhi, 30.7 in Haryana, 30.3 in Madhya Pradesh and 29.9 in Uttar Pradesh. Kerala has 18.0 lakh per seat and Tamil Nadu 19.8. A Bihar seat therefore stands for 1.8 times as many people as a Kerala seat, because seats still follow the 1971 Census.",
+    "policy": "The small territories read very low (Lakshadweep 0.7 lakh, Ladakh 3.0) because every unit has at least one seat. The Bill keeps each state's share of seats and raises every count by half, which would cut each figure here by about a third and leave the order as it is. Population is NCRB's 2024 projection, not the Census.",
+    "takeaway_hi": "औसतन एक लोकसभा सीट 25.9 लाख लोगों का प्रतिनिधित्व करती है, पर राजस्थान में 32.9 लाख, बिहार में 32.3, दिल्ली में 31.3, हरियाणा में 30.7, मध्य प्रदेश में 30.3 और उत्तर प्रदेश में 29.9 लाख का। केरल में यह 18.0 लाख और तमिलनाडु में 19.8 लाख है, क्योंकि सीटें अब भी 1971 की जनगणना पर टिकी हैं।",
+    "title_hi": "आज प्रति लोकसभा सीट जनसंख्या",
+    "tags": [
+      "Lok Sabha",
+      "representation",
+      "population",
+      "delimitation"
+    ]
   }
 ]
