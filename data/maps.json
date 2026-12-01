@@ -226,24 +226,6 @@
     "newer": "ncrb_acid"
   },
   {
-    "id": "X183",
-    "title": "Missing women Sen methodology",
-    "file": "X183_Missing_Women_Sen_Methodology.png",
-    "section": "gender",
-    "source": "Census/SRS",
-    "year": "2011",
-    "quality": "UNCERTAIN",
-    "takeaway": "India has 63 million 'missing women', the cumulative toll of sex-selective abortion, neglect, and violence.",
-    "policy": "Amartya Sen's 'missing women' metric quantifies gender discrimination across the whole lifecycle, from birth onwards.",
-    "tags": [
-      "missing women",
-      "Sen",
-      "gender"
-    ],
-    "title_hi": "लापता महिलाएँ, सेन पद्धति",
-    "takeaway_hi": "भारत में 63 मिलियन 'लापता महिलाएँ' हैं — लिंग-चयनात्मक गर्भपात, उपेक्षा और हिंसा का संचयी बोझ।"
-  },
-  {
     "id": "X184",
     "title": "Sex-selective abortion proxy unnatural sex ra",
     "file": "X184_Sex-Selective_Abortion_Proxy_Unnatural_Sex_Ra.png",
@@ -864,24 +846,6 @@
     "title_hi": "मोबाइल इंटरनेट पहुँच",
     "takeaway_hi": "दिल्ली में मोबाइल इंटरनेट की पहुँच 75%+ है; असम और बिहार में 30% से कम।",
     "newer": "X274"
-  },
-  {
-    "id": "S01e",
-    "title": "Hindu temple density per 100 sq. km",
-    "file": "S01e_Hindu_Temple_Density_per_100_sq_km.png",
-    "section": "food-and-culture",
-    "source": "Dharmaviki/IIT-B",
-    "year": "2023",
-    "quality": "UNCERTAIN",
-    "takeaway": "Southern India has 3-5x the temple density of the Hindi heartland, which challenges assumptions about where religiosity lives.",
-    "policy": "Temple density maps cultural infrastructure as well as faith, and it indicates tourism potential and land-use patterns.",
-    "tags": [
-      "temples",
-      "religion",
-      "culture"
-    ],
-    "title_hi": "प्रति 100 वर्ग किमी हिंदू मंदिर घनत्व",
-    "takeaway_hi": "दक्षिण भारत में मंदिरों का घनत्व हिंदी हृदयभूमि से 3-5 गुना है — धार्मिकता कहाँ बसती है, इस धारणा को यह चुनौती देता है।"
   },
   {
     "id": "S01f",
@@ -1757,44 +1721,6 @@
     "newer": "ncrb_dowry_death"
   },
   {
-    "id": "S04j",
-    "title": "Honour killings reported cases",
-    "file": "S04j_Honour_Killings_Reported_Cases.png",
-    "section": "gender",
-    "source": "NCRB",
-    "year": "2022",
-    "quality": "UNCERTAIN",
-    "takeaway": "Honour killing data is deeply uncertain. Some states report zero, which likely reflects non-reporting rather than absence.",
-    "policy": "Honour killings often go unreported or are classified as suicides or accidents. This map shows reported cases, which understate the reality.",
-    "tags": [
-      "honour killings",
-      "violence",
-      "gender"
-    ],
-    "title_hi": "ऑनर किलिंग दर्ज मामले",
-    "takeaway_hi": "ऑनर किलिंग के आँकड़े बेहद अनिश्चित हैं — कुछ राज्य शून्य दर्ज करते हैं, जो संभवतः अनुपस्थिति नहीं बल्कि रिपोर्ट न होने को दर्शाता है।",
-    "newer": "ncrb_honour"
-  },
-  {
-    "id": "S04k",
-    "title": "Witch-hunting deaths",
-    "file": "S04k_Witch-Hunting_Deaths.png",
-    "section": "gender",
-    "source": "NCRB",
-    "year": "2022",
-    "quality": "UNCERTAIN",
-    "takeaway": "Jharkhand, Odisha, and Assam report the most witch-hunting deaths, and the victims are poor, widowed, tribal women.",
-    "policy": "Witch-hunting persists where land disputes intersect with superstition and weak police presence.",
-    "tags": [
-      "witch hunting",
-      "tribal",
-      "gender"
-    ],
-    "title_hi": "डायन-शिकार मौतें",
-    "takeaway_hi": "झारखंड, ओडिशा और असम सबसे अधिक डायन-शिकार मौतें दर्ज करते हैं — गरीब, विधवा, आदिवासी महिलाओं को निशाना बनाते हुए।",
-    "newer": "ncrb_witchcraft"
-  },
-  {
     "id": "S04l",
     "title": "Women with 10+ years of schooling",
     "file": "S04l_Women_with_10+_Years_of_Schooling.png",
@@ -1907,24 +1833,6 @@
     "title_hi": "अनुसूचित जाति बनाम सामान्य टीकाकरण कवरेज अंतर",
     "takeaway_hi": "कई राज्यों में अनुसूचित जाति और सामान्य वर्ग के बच्चों के बीच टीकाकरण का अंतर 15 अंकों से अधिक है।",
     "data_note": "NFHS-6 (2023-24) state fact sheets carry 101 indicators against 131 in NFHS-5 and do not repeat this measure, so NFHS-5 (2019-21) remains the latest state-level figure."
-  },
-  {
-    "id": "S05d",
-    "title": "Inter-caste marriages",
-    "file": "S05d_Inter-Caste_Marriages.png",
-    "section": "caste",
-    "source": "IHDS-II",
-    "year": "2012",
-    "quality": "UNCERTAIN",
-    "takeaway": "Inter-caste marriage rates remain below 10% nationally, highest in Kerala and lowest in Rajasthan.",
-    "policy": "Inter-caste marriage is the most intimate measure of social integration; legislation incentivises but hasn't normalised it.",
-    "tags": [
-      "inter-caste marriage",
-      "social integration",
-      "caste"
-    ],
-    "title_hi": "अंतरजातीय विवाह",
-    "takeaway_hi": "अंतरजातीय विवाह की दर राष्ट्रीय स्तर पर 10% से नीचे बनी हुई है — सबसे अधिक केरल में, सबसे कम राजस्थान में।"
   },
   {
     "id": "S05e",
@@ -2715,24 +2623,6 @@
     "newer": "gsva_services"
   },
   {
-    "id": "S10f",
-    "title": "Child labour working children 5-14",
-    "file": "S10f_Child_Labour_Working_Children_5-14.png",
-    "section": "economy",
-    "source": "PLFS",
-    "year": "2022-23",
-    "quality": "UNCERTAIN",
-    "takeaway": "Child labour (5-14) remains significant in UP, Bihar, and Rajasthan despite legal prohibition.",
-    "policy": "Child labour data is methodologically contested post-2011; proxy indicators suggest the problem persists in informal sectors.",
-    "tags": [
-      "child labour",
-      "exploitation",
-      "economy"
-    ],
-    "title_hi": "बाल श्रम — कामकाजी बच्चे (5-14)",
-    "takeaway_hi": "कानूनी निषेध के बावजूद उत्तर प्रदेश, बिहार और राजस्थान में बाल श्रम (5-14) महत्वपूर्ण बना हुआ है।"
-  },
-  {
     "id": "S10g",
     "title": "Women in non-agricultural employment",
     "file": "S10g_Women_in_Non-Agricultural_Employment.png",
@@ -2902,25 +2792,6 @@
     "title_hi": "उच्च रक्तचाप पुरुष",
     "takeaway_hi": "पुरुषों में उच्च रक्तचाप भी इसी तरह का पैटर्न दिखाता है — दक्षिणी और पश्चिमी राज्यों में अधिक।",
     "newer": "n6_men_bp"
-  },
-  {
-    "id": "S11j",
-    "title": "Diabetes prevalence adults",
-    "file": "S11j_Diabetes_Prevalence_Adults.png",
-    "section": "social-protection",
-    "source": "NFHS-5",
-    "year": "2019-21",
-    "quality": "UNCERTAIN",
-    "takeaway": "Diabetes prevalence ranges from 15%+ in Kerala/Goa to under 5% in Chhattisgarh.",
-    "policy": "India's diabetes epidemic is concentrated in states undergoing nutrition transition, with urban diets and sedentary lifestyles.",
-    "tags": [
-      "diabetes",
-      "NCD",
-      "health"
-    ],
-    "title_hi": "वयस्कों में मधुमेह प्रसार",
-    "takeaway_hi": "मधुमेह का प्रसार केरल/गोवा में 15%+ से लेकर छत्तीसगढ़ में 5% से कम तक है।",
-    "data_note": "NFHS-6 reports high blood sugar separately for women (NFHS-6 map X225) and men, not a single adult diabetes figure. The takeaway on this older map says Chhattisgarh is under 5%, but NFHS-5 reports 9.0% of women and 10.8% of men there with high blood sugar, so the map is flagged UNCERTAIN: check the source before quoting it."
   },
   {
     "id": "S12a",
@@ -3488,6 +3359,24 @@
     ],
     "title_hi": "उच्च रक्त शर्करा वाली महिलाएँ, NFHS-6",
     "takeaway_hi": "राज्यों के बीच यह 6.7 से 28.9 प्रतिशत तक है। भारत का आँकड़ा 17.8 प्रतिशत है, जो NFHS-5 में 13.5 था।"
+  },
+  {
+    "id": "X303",
+    "title": "High blood sugar in men, NFHS-6",
+    "file": "X303_High_blood_sugar_in_men_NFHS_6.png",
+    "section": "health",
+    "source": "NFHS-6 (2023-24)",
+    "year": "2023-24",
+    "quality": "NEW",
+    "takeaway": "Men with high blood sugar ranges from 6.8 per cent in Meghalaya to 32.1 per cent in Goa, with Kerala at 31.9 and Puducherry at 28.8. The India figure is 20.9 per cent, up from 15.6 in NFHS-5, and the figure for men is above the 17.8 per cent for women. Karnataka rose 10.5 points and Meghalaya fell 7.1.",
+    "policy": "These are random blood sugar readings or reported medication, not a diagnosis of diabetes. NFHS-6 is provisional. This sheet replaces an older diabetes map that quoted a figure the NFHS-5 sheets do not support.",
+    "tags": [
+      "NFHS-6",
+      "diabetes",
+      "men"
+    ],
+    "title_hi": "उच्च रक्त शर्करा वाले पुरुष, NFHS-6",
+    "takeaway_hi": "पुरुषों में उच्च रक्त शर्करा मेघालय में 6.8 प्रतिशत से गोवा में 32.1 प्रतिशत तक है। भारत का आँकड़ा 20.9 प्रतिशत है, जो NFHS-5 में 15.6 था।"
   },
   {
     "id": "X226",

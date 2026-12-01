@@ -2045,5 +2045,26 @@
       "population",
       "delimitation"
     ]
+  },
+  {
+    "id": "X303",
+    "indicator": "n6_men_sugar",
+    "section": "health",
+    "file": "X303_High_blood_sugar_in_men_NFHS_6.png",
+    "title": "High blood sugar in men, NFHS-6",
+    "eyebrow": "HOW INDIA LIVES  ·  HEALTH: BLOOD SUGAR",
+    "subtitle": "Share of men aged 15 and over with blood sugar above 140 mg/dl, NFHS-6 (2023-24).\nMeghalaya 6.8 per cent. Goa 32.1. India 20.9, up from 15.6 in NFHS-5.",
+    "callout_note": "of men aged 15 and over have high blood sugar or take medicine for it in {state}, the highest of any state or territory with a figure",
+    "decimals": 1,
+    "suffix": "%",
+    "takeaway": "Men with high blood sugar ranges from 6.8 per cent in Meghalaya to 32.1 per cent in Goa, with Kerala at 31.9 and Puducherry at 28.8. The India figure is 20.9 per cent, up from 15.6 in NFHS-5, and the figure for men is above the 17.8 per cent for women. Karnataka rose 10.5 points and Meghalaya fell 7.1.",
+    "policy": "These are random blood sugar readings or reported medication, not a diagnosis of diabetes. NFHS-6 is provisional. This sheet replaces an older diabetes map that quoted a figure the NFHS-5 sheets do not support.",
+    "takeaway_hi": "पुरुषों में उच्च रक्त शर्करा मेघालय में 6.8 प्रतिशत से गोवा में 32.1 प्रतिशत तक है। भारत का आँकड़ा 20.9 प्रतिशत है, जो NFHS-5 में 15.6 था।",
+    "title_hi": "उच्च रक्त शर्करा वाले पुरुष, NFHS-6",
+    "tags": [
+      "NFHS-6",
+      "diabetes",
+      "men"
+    ]
   }
 ]
