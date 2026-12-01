@@ -215,4 +215,13 @@ def calcs(by, load, rows_to_csv, fmt, check_equal):
     files['calculations/cpcb_waste.csv'] = rows_to_csv(
         ['state', 'generated_tpd', 'collected_tpd', 'treated_tpd', 'grams_per_person_per_day (mapped)'],
         [[s, d['generated'], d['collected'], d['treated'], w_pc[s]] for s, d in sorted(ws['states'].items())])
+    dl = load('data/loksabha/delimitation-132nd.json')
+    import build_delimitation_indicators as bd
+    pps, _ = bd.people_per_seat(dl)
+    check_equal('ls_seats_bill', {k: v['bill'] for k, v in dl['states'].items()}, by['ls_seats_bill']['values'])
+    check_equal('ls_seats_gap', {k: v['gap'] for k, v in dl['states'].items()}, by['ls_seats_gap']['values'])
+    check_equal('ls_people_per_seat', pps, by['ls_people_per_seat']['values'])
+    files['calculations/lok_sabha_seats.csv'] = rows_to_csv(
+        ['state', 'current_seats', 'seats_under_bill (mapped)', 'seats_2027_projection_unscaled', 'seats_2027_projection_scaled_to_824', 'bill_minus_scaled (mapped)', 'lakh_people_per_current_seat (mapped)'],
+        [[s, d['current'], d['bill'], d['proj_2027'], d['scaled_824'], d['gap'], pps[s]] for s, d in sorted(dl['states'].items())])
     return files

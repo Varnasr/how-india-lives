@@ -1,0 +1,37 @@
+indicator_id,indicator,state,value,unit,year,previous_value,previous_year,change,small_sample,source,source_url,retrieved
+n6_men_sugar,Men with high blood sugar,Andaman and Nicobar,21.4,%,2023-24,17.9,2019-21,3.5,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Andhra Pradesh,24.1,%,2023-24,21.8,2019-21,2.3,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Arunachal Pradesh,12.7,%,2023-24,11.9,2019-21,0.8,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Assam,15.6,%,2023-24,16.0,2019-21,-0.4,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Bihar,17.3,%,2023-24,16.2,2019-21,1.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Chandigarh,17.1,%,2023-24,16.6,2019-21,0.5,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Chhattisgarh,20.9,%,2023-24,10.8,2019-21,10.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Dadra and Nagar Haveli and Daman and Diu,15.1,%,2023-24,16.4,2019-21,-1.3,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Delhi,22.2,%,2023-24,14.1,2019-21,8.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Goa,32.1,%,2023-24,24.1,2019-21,8.0,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Gujarat,18.6,%,2023-24,16.9,2019-21,1.7,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Haryana,18.5,%,2023-24,13.5,2019-21,5.0,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Himachal Pradesh,20.0,%,2023-24,14.7,2019-21,5.3,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Jammu and Kashmir,11.3,%,2023-24,8.0,2019-21,3.3,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Jharkhand,21.8,%,2023-24,14.1,2019-21,7.7,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Karnataka,26.1,%,2023-24,15.6,2019-21,10.5,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Kerala,31.9,%,2023-24,27.0,2019-21,4.9,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Ladakh,8.8,%,2023-24,8.3,2019-21,0.5,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Lakshadweep,23.8,%,2023-24,20.7,2019-21,3.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Madhya Pradesh,18.3,%,2023-24,12.2,2019-21,6.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Maharashtra,17.7,%,2023-24,13.6,2019-21,4.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Meghalaya,6.8,%,2023-24,13.9,2019-21,-7.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Mizoram,13.7,%,2023-24,15.4,2019-21,-1.7,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Nagaland,10.9,%,2023-24,12.4,2019-21,-1.5,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Odisha,26.6,%,2023-24,17.0,2019-21,9.6,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Puducherry,28.8,%,2023-24,21.7,2019-21,7.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Punjab,22.3,%,2023-24,14.1,2019-21,8.2,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Rajasthan,12.7,%,2023-24,8.9,2019-21,3.8,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Sikkim,15.6,%,2023-24,15.7,2019-21,-0.1,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Tamil Nadu,26.7,%,2023-24,22.1,2019-21,4.6,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Telangana,24.5,%,2023-24,18.1,2019-21,6.4,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Tripura,25.1,%,2023-24,19.3,2019-21,5.8,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Uttar Pradesh,19.5,%,2023-24,11.6,2019-21,7.9,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,Uttarakhand,21.4,%,2023-24,14.2,2019-21,7.2,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,West Bengal,26.8,%,2023-24,21.3,2019-21,5.5,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19
+n6_men_sugar,Men with high blood sugar,India (national figure as published or computed),20.9,%,2023-24,15.6,2019-21,5.3,,NFHS-6 (2023-24),https://www.nfhsiips.in/,2026-10-19

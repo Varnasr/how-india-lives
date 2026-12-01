@@ -22,7 +22,7 @@ produces no diff, which is what lets CI use it as a staleness gate.
 
 ## Two data files, two completely different jobs
 
-- **`data/maps.json`** is a catalogue of 259 PNGs. It carries no per-state
+- **`data/maps.json`** is a catalogue of 256 PNGs. It carries no per-state
   numbers at all, only metadata and prose. **205 of them were produced outside
   this repository**, from sources this repository does not hold, and cannot be
   regenerated here.
@@ -151,7 +151,8 @@ A static map from the 2011 Census, or from NFHS-5 where NFHS-6 does not repeat t
 item. `data/maps.json` gives it a `data_note` saying why (the census is decennial and the next is planned for
 2027; NFHS-6 carries 101 indicators against 131 and omits this one), the map page prints it under the
 vintage line, and the index marks it "latest available". `check_data.py` fails if such a map has no note.
-S11j is flagged UNCERTAIN because its takeaway does not match NFHS-5's blood-sugar figures. Where NFHS-6 does
+Seven UNCERTAIN maps whose sources could not be traced or did not support the takeaway were dropped on 1 December 2026
+(X183, S01e, S04j, S04k, S05d, S10f, S11j); X303 (men's blood sugar, NFHS-6) stands where S11j was. Where NFHS-6 does
 repeat a measure the map gets a `newer` link instead (S12i, S03n, S04d, S04l and others).
 
 ## Maps built from PDFs
@@ -279,7 +280,7 @@ of them throwing:
   passed the array index as the `hidden` argument, so cards two and three got
   `hidden-card`. Each theme showed its lead map and one card.
 - **A search could count results it did not show.** A matching card behind
-  "Show all" stayed `display: none`, so "2 of 259 maps" sat above an empty
+  "Show all" stayed `display: none`, so "2 of 262 maps" sat above an empty
   page. `applyFilters()` sets `body.filtering`, which lifts the collapse, and
   hides a theme with no match.
 
@@ -369,7 +370,7 @@ substitutes for each other, and this repository is the argument for that.
   never see it. A check pins that both data files are still in `PRECACHE`, so
   removing one has to be deliberate.
 - **Counts are written in prose in three places**: `scripts/build_map_pages.py`
-  ("All 259 maps" in the page footer), `data/README.md` and `README.md`. All
+  ("All 256 maps" in the page footer), `data/README.md` and `README.md`. All
   three are pinned against the actual lengths. `index.html`, `stories.html`,
   `methodology.html` and `explore.html` carry the number too, in titles, Open
   Graph tags and the JSON-LD block, and nothing pins those.
@@ -377,9 +378,8 @@ substitutes for each other, and this repository is the argument for that.
   22 larger states; PLFS and the Census cover all 36. A state left grey has no
   published figure, not a low one, and the note under the map says so. Do not
   fill a gap by interpolation.
-- **Ten maps in `maps.json` are self-flagged `quality: "UNCERTAIN"`** and are
-  published anyway. That is a live decision, not a bug, but check the flag before
-  quoting a figure from one.
+- **No map in `maps.json` is flagged `quality: "UNCERTAIN"` now.** Seven were dropped on 1 December 2026 rather than
+  kept with a warning. A map whose source cannot be traced is removed, not flagged.
 - **The static maps run on old vintages**: 37 on NFHS-5 (2019-21) and 37 on
   Census 2011. The six generated sheets are the exception, and they inherit
   their vintage from the indicator rather than carrying one of their own.
