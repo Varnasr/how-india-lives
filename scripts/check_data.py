@@ -165,7 +165,8 @@ def main():
     # Three files state the map count in prose. A count that is written down
     # rather than derived goes stale the first time a map is added.
     n_maps = len(maps)
-    for path in ('scripts/build_map_pages.py', 'data/README.md', 'README.md'):
+    for path in ('scripts/build_map_pages.py', 'data/README.md', 'README.md', 'index.html',
+                 'stories.html', 'methodology.html', 'docs/README.md', 'docs/faq.md', 'docs/themes.md'):
         text = open(os.path.join(ROOT, path), encoding='utf-8').read()
         stale = sorted({int(n) for n in re.findall(r'\b(\d{3})\s+(?:static\s+)?maps\b', text)
                         if int(n) != n_maps})

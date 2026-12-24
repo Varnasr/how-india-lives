@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hil-v61';
+const CACHE_NAME = 'hil-v62';
 const PRECACHE = [
     '/',
     '/index.html',
