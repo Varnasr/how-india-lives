@@ -20,7 +20,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 PUBLISHED = {
-    "index.html", "explore.html", "methodology.html", "stories.html",
+    "index.html", "explore.html", "methodology.html", "stories.html", "year-in-review.html",
     "m", "maps", "data", "assets", "fonts", "docs",
     "sw.js", "manifest.json", "robots.txt", "sitemap.xml", "LICENSE",
 }
