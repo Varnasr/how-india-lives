@@ -232,7 +232,7 @@ def raw_series_calcs(by):
     files['calculations/plfs_women_nonagri.csv'] = rows_to_csv(
         ['state_or_india', 'pct_of_women_workers_in_agriculture_2025 (as published by MoSPI)', 'pct_outside_agriculture (100 - agriculture share, 1 dp)'],
         [[s, v, round(100 - v, 1)] for s, v in sorted(ag.items())])
-    cap = load('data/mospi/mnre-total-2026-07.json')
+    cap = load('data/mospi/mnre-total-2026-10.json')
     pop = load('data/ncrb/crime-in-india-2024-other.json')
     rows, got = [], {}
     for s, mw in sorted(cap['capacity_mw'].items()):
@@ -245,7 +245,7 @@ def raw_series_calcs(by):
         rows.append([s, mw, lakh, got[s], ''])
     check_equal('mnre_per_person', got, by['mnre_per_person']['values'])
     files['calculations/mnre_per_person.csv'] = rows_to_csv(
-        ['state', 'installed_renewable_capacity_mw_july_2026 (MoSPI MNRE Total Power)', 'population_lakh_2024_projection (NCRB Table 2A.1)', 'watts_per_person (MW x 10 / lakh)', 'note'], rows)
+        ['state', 'installed_renewable_capacity_mw_october_2026 (MoSPI MNRE Total Power)', 'population_lakh_2024_projection (NCRB Table 2A.1)', 'watts_per_person (MW x 10 / lakh)', 'note'], rows)
     return files
 
 

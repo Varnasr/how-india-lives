@@ -1,0 +1,38 @@
+indicator_id,indicator,state,value,unit,year,previous_value,previous_year,change,small_sample,source,source_url,retrieved
+bmw_treated_pct,Bio-medical waste treated and disposed,Andaman and Nicobar,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Andhra Pradesh,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Arunachal Pradesh,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Assam,79.0,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Bihar,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Chandigarh,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Chhattisgarh,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Dadra and Nagar Haveli and Daman and Diu,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Delhi,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Goa,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Gujarat,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Haryana,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Himachal Pradesh,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Jammu and Kashmir,99.9,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Jharkhand,97.5,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Karnataka,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Kerala,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Ladakh,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Lakshadweep,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Madhya Pradesh,96.5,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Maharashtra,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Manipur,69.7,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Meghalaya,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Mizoram,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Nagaland,99.6,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Odisha,95.8,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Puducherry,79.8,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Punjab,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Rajasthan,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Sikkim,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Tamil Nadu,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Telangana,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Tripura,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Uttar Pradesh,99.9,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,Uttarakhand,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,West Bengal,100,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24
+bmw_treated_pct,Bio-medical waste treated and disposed,India (national figure as published or computed),99.4,% of waste generated,2024,,,,,"MoSPI (Bio Medical Waste, from the Central Pollution Control Board)",https://mospi.gov.in/,2026-12-24

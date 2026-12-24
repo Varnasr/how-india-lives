@@ -1,0 +1,153 @@
+{
+ "source": "MoSPI open data, dataset BMW (Bio Medical Waste), indicators 1 (generated) and 2 (treated and disposed), calendar year 2024, kg a day, by state and union territory; read with the MoSPI MCP tool get_data on 2026-12-24. MoSPI publishes no All India row.",
+ "url": "https://mospi.gov.in/",
+ "retrieved": "2026-12-24",
+ "year": "2024",
+ "unit": "kg a day",
+ "states": {
+  "Andaman & Nicobar Islands": {
+   "generated": 521.45,
+   "treated": 521.45
+  },
+  "Andhra Pradesh": {
+   "generated": 20485.36,
+   "treated": 20485.36
+  },
+  "Arunachal Pradesh": {
+   "generated": 209.23,
+   "treated": 209.23
+  },
+  "Assam": {
+   "generated": 6832.189,
+   "treated": 5398.326
+  },
+  "Bihar": {
+   "generated": 28365.3,
+   "treated": 28365.3
+  },
+  "Chandigarh": {
+   "generated": 6599.0,
+   "treated": 6599.0
+  },
+  "Chhattisgarh": {
+   "generated": 11155.25,
+   "treated": 11154.927
+  },
+  "Dadra & Nagar Haveli and Daman & Diu": {
+   "generated": 537.98,
+   "treated": 537.98
+  },
+  "Delhi": {
+   "generated": 33620.56,
+   "treated": 33620.56
+  },
+  "Goa": {
+   "generated": 2323.12,
+   "treated": 2323.12
+  },
+  "Gujarat": {
+   "generated": 56512.16,
+   "treated": 56512.16
+  },
+  "Haryana": {
+   "generated": 22949.592,
+   "treated": 22949.592
+  },
+  "Himachal Pradesh": {
+   "generated": 4593.93,
+   "treated": 4593.93
+  },
+  "Jammu & Kashmir": {
+   "generated": 8650.04,
+   "treated": 8643.43
+  },
+  "Jharkhand": {
+   "generated": 6141.308,
+   "treated": 5988.26
+  },
+  "Karnataka": {
+   "generated": 74443.3,
+   "treated": 74443.3
+  },
+  "Kerala": {
+   "generated": 96773.817,
+   "treated": 96773.817
+  },
+  "Ladakh": {
+   "generated": 90.98,
+   "treated": 90.98
+  },
+  "Lakshadweep": {
+   "generated": 29.41,
+   "treated": 29.41
+  },
+  "Madhya Pradesh": {
+   "generated": 20993.039,
+   "treated": 20268.605
+  },
+  "Maharashtra": {
+   "generated": 77706.0,
+   "treated": 77705.0
+  },
+  "Manipur": {
+   "generated": 1584.79,
+   "treated": 1104.93
+  },
+  "Meghalaya": {
+   "generated": 2172.876,
+   "treated": 2172.876
+  },
+  "Mizoram": {
+   "generated": 755.4,
+   "treated": 755.4
+  },
+  "Nagaland": {
+   "generated": 1003.71,
+   "treated": 999.45
+  },
+  "Odisha": {
+   "generated": 21503.154,
+   "treated": 20608.847
+  },
+  "Puducherry": {
+   "generated": 4897.0,
+   "treated": 3910.0
+  },
+  "Punjab": {
+   "generated": 26067.0,
+   "treated": 26067.0
+  },
+  "Rajasthan": {
+   "generated": 20975.058,
+   "treated": 20975.058
+  },
+  "Sikkim": {
+   "generated": 667.5,
+   "treated": 667.5
+  },
+  "Tamil Nadu": {
+   "generated": 60723.694,
+   "treated": 60723.694
+  },
+  "Telangana": {
+   "generated": 31272.0,
+   "treated": 31272.0
+  },
+  "Tripura": {
+   "generated": 1630.88,
+   "treated": 1630.88
+  },
+  "Uttarakhand": {
+   "generated": 9239.42,
+   "treated": 9239.42
+  },
+  "Uttar Pradesh": {
+   "generated": 106128.0,
+   "treated": 106028.0
+  },
+  "West Bengal": {
+   "generated": 41456.96,
+   "treated": 41456.96
+  }
+ }
+}

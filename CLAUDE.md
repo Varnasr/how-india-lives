@@ -22,15 +22,15 @@ produces no diff, which is what lets CI use it as a staleness gate.
 
 ## Two data files, two completely different jobs
 
-- **`data/maps.json`** is a catalogue of 256 PNGs. It carries no per-state
+- **`data/maps.json`** is a catalogue of 258 PNGs. It carries no per-state
   numbers at all, only metadata and prose. **205 of them were produced outside
   this repository**, from sources this repository does not hold, and cannot be
   regenerated here.
-- **`data/interactive-data.json`** is the numeric layer, 100 indicators keyed by
+- **`data/interactive-data.json`** is the numeric layer, 112 indicators keyed by
   state. `explore.html` renders it as a live SVG choropleth from
   `data/india-states.geojson`, with hover, keyboard navigation and a scatterplot.
 
-**The other 51 are generated (X206 to X256), and that is the path a new sheet should take.**
+**The other 53 are generated (X206 to X256, X304 and X305 among them), and that is the path a new sheet should take.**
 `scripts/render/` renders a sheet from an indicator in `interactive-data.json`,
 so the static map and the interactive map of the same indicator are drawing the
 same numbers and cannot disagree. X206 to X211 were made this way on
@@ -370,10 +370,9 @@ substitutes for each other, and this repository is the argument for that.
   never see it. A check pins that both data files are still in `PRECACHE`, so
   removing one has to be deliberate.
 - **Counts are written in prose in three places**: `scripts/build_map_pages.py`
-  ("All 256 maps" in the page footer), `data/README.md` and `README.md`. All
+  ("All 258 maps" in the page footer), `data/README.md` and `README.md`. All
   three are pinned against the actual lengths. `index.html`, `stories.html`,
-  `methodology.html` and `explore.html` carry the number too, in titles, Open
-  Graph tags and the JSON-LD block, and nothing pins those.
+  `methodology.html` and the docs carry the number too, and `check_data.py` pins those as well. `explore.html` carries it in a few places that nothing pins.
 - **Coverage differs by source and grey is honest.** The SRS and NSS series cover
   22 larger states; PLFS and the Census cover all 36. A state left grey has no
   published figure, not a low one, and the note under the map says so. Do not
@@ -471,3 +470,7 @@ Netlify deploys from `main` and publishes only what `scripts/stage_site.py`
 names as published (`netlify.toml`), so `CLAUDE.md`, `scripts/` and the
 contributor notes are not served. A new top-level file fails CI until it is
 named published or kept back. GitHub Pages served the site until 2026-10-12.
+
+## MNRE and bio-medical waste (December 2026)
+
+`data/mospi/mnre-total-2026-10.json` replaced the July file: October 2026 is the newest month MoSPI's MNRE series holds, read with the MCP tool because the REST path was not reachable from the sandbox. The August to October All India totals (295,554, 299,247 and 303,463 MW) rise about 1.2 per cent a month, so a refresh moves every per-person figure a little and none of the ranking. `scripts/build_bmw_indicators.py` adds X304 (bio-medical waste generated per person) and X305 (share treated and disposed) from MoSPI's BMW dataset for 2024. Chandigarh reads far above every other state because a regional referral hospital is counted against a small resident population, and the source says nothing about what happens to waste that is not treated.
