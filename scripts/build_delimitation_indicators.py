@@ -25,7 +25,7 @@ def build():
     return [{
         'id': 'ls_seats_bill', 'theme': 'Democracy', 'name': 'Lok Sabha Seats Under the 132nd Amendment Bill', 'unit': 'seats',
         'source': 'PRS Legislative Research, The Constitution (132nd Amendment) Bill, 2026, Annexure Table 1', 'year': 'Bill of 30 Nov 2026',
-        'desc': 'Seats each state and union territory would have if the Constitution (132nd Amendment) Bill, 2026 is passed: current seats on the 1971 Census plus 50 per cent, rounded, 824 in all against 543 today. The Bill was introduced on 30 November 2026 and had not been voted when this was written, and the Delimitation Commission would settle the final numbers. India: 824 seats, so no national marker is drawn.',
+        'desc': 'Seats each state and union territory would have under the Constitution (132nd Amendment) Bill, 2026: current seats on the 1971 Census plus 50 per cent, rounded, 824 in all against 543 today. The Bill was introduced on 30 November 2026 and, per PRS, passed the Lok Sabha on 1 December and the Rajya Sabha on 3 December; the figures are from the Bill as introduced, read on 1 December 2026, and the Delimitation Commission would settle the final numbers. India: 824 seats, so no national marker is drawn.',
         'higherIsBetter': None, 'national': None, 'values': {s: d['bill'] for s, d in st.items()}, 'sourceUrl': URL, **c,
         'name_hi': 'संविधान (132वां संशोधन) विधेयक के अंतर्गत लोकसभा सीटें', 'unit_hi': 'सीटें',
         'desc_hi': 'यदि संविधान (132वां संशोधन) विधेयक, 2026 पारित होता है तो प्रत्येक राज्य और केंद्रशासित प्रदेश के पास सीटें: 1971 की जनगणना पर वर्तमान सीटें और उनका 50 प्रतिशत, कुल 824 (आज 543)। विधेयक 30 नवंबर 2026 को पेश हुआ और इसे लिखते समय इस पर मतदान नहीं हुआ था।',
