@@ -22,7 +22,7 @@ Rebuilt from a source I read myself. The new sheet is named.
 | Map | Title | Newest release found | Caveat |
 |---|---|---|---|
 | S02j | Human Trafficking Cases per 10 lakh populatio | X262 (see data/CALCULATIONS.md) | Verified in the Volume I PDF text that Tables 14.1-8 are in Volume III, which neither the mirror nor ncrb.gov.in's year page gave me; the repo's CLAUDE.md says the same. Counts are registrations, not prevalence. |
-| S08l | Renewable Energy Capacity per Capita | X260 (see data/CALCULATIONS.md) | Needs a state population projection for the denominator. Latest API month was July 2026; Sept 2026 figures exist only in secondary reports. |
+| S08l | Renewable Energy Capacity per Capita | X260 (see data/CALCULATIONS.md) | Needs a state population projection for the denominator. Refreshed to October 2026 on 24 December 2026. |
 | S10g | Women in Non-Agricultural Employment | X261 (see data/CALCULATIONS.md) | Compute as 100 minus the agriculture share (industry_section A); shares shift sharply between years because PLFS 2025 changed its sample design, so note the break. |
 
 ## Updatable now

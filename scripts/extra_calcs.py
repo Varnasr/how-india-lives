@@ -215,6 +215,15 @@ def calcs(by, load, rows_to_csv, fmt, check_equal):
     files['calculations/cpcb_waste.csv'] = rows_to_csv(
         ['state', 'generated_tpd', 'collected_tpd', 'treated_tpd', 'grams_per_person_per_day (mapped)'],
         [[s, d['generated'], d['collected'], d['treated'], w_pc[s]] for s, d in sorted(ws['states'].items())])
+    bm = load('data/mospi/bmw-2024.json')
+    import build_bmw_indicators as bb
+    bmr = bb.rows(bm)
+    bpop = {s: v['population_lakh'] for s, v in load('data/ncrb/crime-in-india-2024-other.json')['states'].items()}
+    check_equal('bmw_pc', {s: round(v['generated'] * 1000 / (bpop[s] * 1e5), 2) for s, v in bmr.items()}, by['bmw_pc']['values'])
+    check_equal('bmw_treated_pct', {s: round(v['treated'] / v['generated'] * 100, 1) for s, v in bmr.items()}, by['bmw_treated_pct']['values'])
+    files['calculations/bio_medical_waste.csv'] = rows_to_csv(
+        ['state', 'generated_kg_per_day', 'treated_and_disposed_kg_per_day', 'population_lakh_2024_projection (NCRB Table 2A.1)', 'grams_per_person_per_day (mapped)', 'treated_pct (mapped)'],
+        [[s, v['generated'], v['treated'], bpop[s], round(v['generated'] * 1000 / (bpop[s] * 1e5), 2), round(v['treated'] / v['generated'] * 100, 1)] for s, v in sorted(bmr.items())])
     dl = load('data/loksabha/delimitation-132nd.json')
     import build_delimitation_indicators as bd
     pps, _ = bd.people_per_seat(dl)

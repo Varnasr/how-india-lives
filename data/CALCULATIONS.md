@@ -54,7 +54,7 @@ Source: MoSPI National Accounts Statistics, state series, base year 2011-12, cur
 
 ## Renewable capacity per person (`mnre_per_person`)
 
-Installed renewable capacity is MoSPI's MNRE series `Total Power` (solar, wind, hydro including large hydro, bio) in MW for July 2026; the 36 states and UTs plus 'Others' add to the All India row within 1 MW. Population is the 2024 state figure (lakh) NCRB prints beside its murder table, taken from the National Commission on Population's 2020 projections. Watts per person = MW x 1,000,000 / (lakh x 100,000) = MW x 10 / lakh. The capacity year (2026) and the population year (2024) differ. The national figure is All India capacity over the total population.
+Installed renewable capacity is MoSPI's MNRE series `Total Power` (solar, wind, hydro including large hydro, bio) in MW for October 2026; the 36 states and UTs plus 'Others' add to the All India row within 1 MW. Population is the 2024 state figure (lakh) NCRB prints beside its murder table, taken from the National Commission on Population's 2020 projections. Watts per person = MW x 1,000,000 / (lakh x 100,000) = MW x 10 / lakh. The capacity year (2026) and the population year (2024) differ. The national figure is All India capacity over the total population.
 
 ## Women workers outside agriculture (`plfs_women_nonagri`)
 
@@ -151,7 +151,7 @@ ORGI, Sample Registration System Statistical Report 2023, Table 16 (page 315) an
 
 ## Startups per lakh people (`dpiit_startups`)
 
-DPIIT, Lok Sabha Unstarred Question 1446 of 28 July 2026, Annexure I: entities recognised as startups as on 30 June 2026, by state and UT (`scripts/extract_dpiit_startups.py`). The 36 rows add to the 2,40,092 the answer gives for India, and Odisha and Karnataka match the figures in its text. Startups per lakh = startups / population (NCRB's 2024 projection in lakh). A startup is counted at its registered address, which concentrates in Delhi, Karnataka and Maharashtra, and recognition does not say the business still trades. S10i links here as its newer map.
+DPIIT, Lok Sabha Unstarred Question 1446 of 28 October 2026, Annexure I: entities recognised as startups as on 30 June 2026, by state and UT (`scripts/extract_dpiit_startups.py`). The 36 rows add to the 2,40,092 the answer gives for India, and Odisha and Karnataka match the figures in its text. Startups per lakh = startups / population (NCRB's 2024 projection in lakh). A startup is counted at its registered address, which concentrates in Delhi, Karnataka and Maharashtra, and recognition does not say the business still trades. S10i links here as its newer map.
 
 ## Mean age at effective marriage of females (`srs_marriage_age`)
 
@@ -183,7 +183,7 @@ Ministry of Power, Rajya Sabha Unstarred Question 3185 of 28 March 2023, Annexur
 
 ## Rural tap water supply (`jjm_tap_pct`)
 
-Ministry of Jal Shakti, Lok Sabha Starred Question 62 of 23 July 2026, annexure (Jal Jeevan Mission IMIS, as on 18 July 2026) (`scripts/extract_jjm_tap.py`; the PDF is pinned). The 34 rows add to the printed totals of 19,35.54 lakh rural households and 15,88.96 lakh with tap supply, and each printed per cent lies within the range its lakh figures give once rounding to 0.01 lakh is allowed for. The printed per cent is mapped. It counts connections the states report, not supply that runs or water that is safe. Delhi and Chandigarh have no rural population. S02l links here as its newer map.
+Ministry of Jal Shakti, Lok Sabha Starred Question 62 of 23 October 2026, annexure (Jal Jeevan Mission IMIS, as on 18 October 2026) (`scripts/extract_jjm_tap.py`; the PDF is pinned). The 34 rows add to the printed totals of 19,35.54 lakh rural households and 15,88.96 lakh with tap supply, and each printed per cent lies within the range its lakh figures give once rounding to 0.01 lakh is allowed for. The printed per cent is mapped. It counts connections the states report, not supply that runs or water that is safe. Delhi and Chandigarh have no rural population. S02l links here as its newer map.
 
 ## Solid waste generated per person (`cpcb_waste_pc`)
 
@@ -192,3 +192,7 @@ Ministry of Environment, Forest and Climate Change, Lok Sabha Unstarred Question
 ## Lok Sabha seats under the 132nd Amendment Bill (`ls_seats_bill`, `ls_seats_gap`, `ls_people_per_seat`)
 
 PRS Legislative Research, The Constitution (132nd Amendment) Bill, 2026, Annexure Table 1 (`scripts/extract_prs_delimitation.py`; a web page read on 1 December 2026, so not pinned by hash). Per state and union territory: current seats on the 1971 Census, seats under the Bill (each count plus 50 per cent, rounded), seats on projected 2027 population (National Commission on Population estimates, used by PRS as a stand-in for the Census 2027, with the four states under 60 lakh people held at their seats), and that allocation scaled to the Bill's 824. The 36 rows add to PRS's printed totals of 543, 824, 553, 821 and +3, and in every row the Bill's seats minus the scaled figure equal the printed difference. The Bill was introduced on 30 November 2026 and no vote had been held when this was written. These are scenarios, not forecasts. People per seat = NCRB 2024 population projection in lakh divided by current seats.
+
+## Bio-medical waste (`bmw_pc`, `bmw_treated_pct`)
+
+MoSPI open data, dataset BMW (Bio Medical Waste), calendar year 2024, kg a day by state and union territory: waste generated (indicator 1) and waste treated and disposed (indicator 2), read on 24 December 2026 (`data/mospi/bmw-2024.json`; the source is an API, so it is not pinned by hash). MoSPI publishes no All India row, so the national figures are sums of the 36 rows (809,610 kg a day generated, 804,826 treated). Per person: kg a day x 1,000 / (population in lakh x 100,000) = grams a person a day, on the 2024 population projections NCRB prints; the capacity year and population year agree, but the waste is reported by hospitals, which draw patients from beyond state lines, so a small territory with a large referral hospital (Chandigarh) reads high. Treated share: treated and disposed / generated x 100, one decimal; 27 of 36 round to 100.0. The source does not say what happens to waste that is generated and not treated.

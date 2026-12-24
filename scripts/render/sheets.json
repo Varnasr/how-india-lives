@@ -1141,16 +1141,16 @@
     "indicator": "mnre_per_person",
     "section": "environment",
     "file": "X260_Renewable_capacity_per_person_MNRE_2026.png",
-    "title": "Installed renewable capacity per person, July 2026",
+    "title": "Installed renewable capacity per person, October 2026",
     "eyebrow": "HOW INDIA LIVES  ·  ENVIRONMENT: POWER FROM RENEWABLE SOURCES",
-    "subtitle": "Installed renewable capacity (solar, wind, hydro including large hydro, bio) in watts per person,\nJuly 2026, on 2024 projected populations. India 208 W.",
+    "subtitle": "Installed renewable capacity (solar, wind, hydro including large hydro, bio) in watts per person,\nOctober 2026, on 2024 projected populations. India 216 W.",
     "callout_note": "watts of installed renewable capacity per person in {state}",
     "decimals": 0,
     "suffix": "",
-    "takeaway": "Sikkim has 3,350 watts of installed renewable capacity per person, Himachal Pradesh 1,726 and Arunachal Pradesh 1,438, against 208 for India and 5 in Bihar. Gujarat has 724 and Rajasthan 612. Jharkhand and Tripura have 14 each.",
-    "policy": "This is capacity, not electricity generated: solar and wind plants run for a fraction of the year, and large hydro depends on rain. Large hydro is in MoSPI's total (Himachal Pradesh's 12,980 MW is 11,571 MW of large hydro), and small populations push the per-person figure up. Capacity is for July 2026 and population is a 2024 projection.",
-    "takeaway_hi": "सिक्किम में प्रति व्यक्ति 3,350 वाट स्थापित नवीकरणीय क्षमता है, हिमाचल प्रदेश में 1,726 और अरुणाचल प्रदेश में 1,438, जबकि भारत का आँकड़ा 208 और बिहार का 5 है। गुजरात में 724 और राजस्थान में 612 है। झारखंड और त्रिपुरा में 14-14।",
-    "title_hi": "प्रति व्यक्ति स्थापित नवीकरणीय क्षमता, जुलाई 2026",
+    "takeaway": "Sikkim has 3,350 watts of installed renewable capacity per person, Himachal Pradesh 1,727 and Arunachal Pradesh 1,597, against 216 for India and 6 in Bihar. Gujarat has 775 and Rajasthan 634. Tripura has 16 and Jharkhand 17.",
+    "policy": "This is capacity, not electricity generated: solar and wind plants run for a fraction of the year, and large hydro depends on rain. Large hydro is in MoSPI's total (Himachal Pradesh's 12,985 MW is 11,571 MW of large hydro), and small populations push the per-person figure up. Capacity is for October 2026 and population is a 2024 projection.",
+    "takeaway_hi": "सिक्किम में प्रति व्यक्ति 3,350 वाट स्थापित नवीकरणीय क्षमता है, हिमाचल प्रदेश में 1,727 और अरुणाचल प्रदेश में 1,597, जबकि भारत का आँकड़ा 216 और बिहार का 6 है। गुजरात में 775 और राजस्थान में 634 है। त्रिपुरा में 16 और झारखंड में 17।",
+    "title_hi": "प्रति व्यक्ति स्थापित नवीकरणीय क्षमता, अक्टूबर 2026",
     "tags": [
       "renewable energy",
       "MNRE",
@@ -2065,6 +2065,50 @@
       "NFHS-6",
       "diabetes",
       "men"
+    ]
+  },
+  {
+    "id": "X304",
+    "indicator": "bmw_pc",
+    "section": "environment",
+    "file": "X304_Biomedical_waste_generated_per_person_MoSPI_2024.png",
+    "title": "Bio-medical waste generated per person, 2024",
+    "eyebrow": "HOW INDIA LIVES  ·  ENVIRONMENT: WASTE",
+    "subtitle": "Bio-medical waste generated, grams per person per day, 2024.\nIndia: 0.58 grams (about 810 tonnes a day in all).",
+    "callout_note": "grams of bio-medical waste generated per person per day in {state}",
+    "decimals": 2,
+    "suffix": "",
+    "takeaway": "Bio-medical waste reported for 2024 comes to about 810 tonnes a day across the 36 states and territories, 0.58 grams for each person. Chandigarh (5.28 grams), Puducherry (2.88), Kerala (2.69), Delhi (1.54) and Goa (1.46) report the most per person, and Arunachal Pradesh (0.13), Jharkhand (0.15), Assam (0.19), Bihar (0.22) and Madhya Pradesh (0.24) the least.",
+    "policy": "Hospitals draw patients from beyond state lines, and a city with a large referral hospital counts their waste against a small resident population, which is the likeliest reason Chandigarh reads highest. States also differ in how completely they report, so a low figure may mean waste that is not counted. The figure is not a measure of illness. Waste is for 2024 and population is NCRB's 2024 projection.",
+    "takeaway_hi": "2024 के लिए 36 राज्यों और केंद्रशासित प्रदेशों में लगभग 810 टन प्रतिदिन जैव-चिकित्सा अपशिष्ट बताया गया, यानी 0.58 ग्राम प्रति व्यक्ति। प्रति व्यक्ति सबसे अधिक चंडीगढ़ (5.28 ग्राम), पुडुचेरी (2.88), केरल (2.69), दिल्ली (1.54) और गोवा (1.46) बताते हैं, और सबसे कम अरुणाचल प्रदेश (0.13), झारखंड (0.15), असम (0.19), बिहार (0.22) और मध्य प्रदेश (0.24)।",
+    "title_hi": "प्रति व्यक्ति उत्पन्न जैव-चिकित्सा अपशिष्ट, 2024",
+    "tags": [
+      "bio-medical waste",
+      "hospital waste",
+      "CPCB",
+      "environment"
+    ]
+  },
+  {
+    "id": "X305",
+    "indicator": "bmw_treated_pct",
+    "section": "environment",
+    "file": "X305_Biomedical_waste_treated_and_disposed_MoSPI_2024.png",
+    "title": "Bio-medical waste treated and disposed, 2024",
+    "eyebrow": "HOW INDIA LIVES  ·  ENVIRONMENT: WASTE",
+    "subtitle": "Bio-medical waste treated and disposed as a share of waste generated, 2024.\nIndia: 99.4 per cent; 27 of 36 states and territories report 100.",
+    "callout_note": "of bio-medical waste generated is reported treated and disposed in {state}",
+    "decimals": 1,
+    "suffix": "%",
+    "takeaway": "Of the bio-medical waste reported as generated in 2024, 99.4 per cent was reported as treated and disposed, with 27 of the 36 states and territories at 100 per cent to one decimal. The gap is largest in Manipur (69.7 per cent), Assam (79.0), Puducherry (79.8), Odisha (95.8) and Madhya Pradesh (96.5). Together the gap is about 4,785 kg a day.",
+    "policy": "The source gives only the two quantities and does not say what happens to waste that is generated and not treated. In kg a day the gap is 1,434 in Assam, 987 in Puducherry, 894 in Odisha, 724 in Madhya Pradesh and 480 in Manipur. A figure of 100 is the figure reported, and nothing here shows an inspection or audit of it.",
+    "takeaway_hi": "2024 में उत्पन्न बताए गए जैव-चिकित्सा अपशिष्ट का 99.4 प्रतिशत उपचारित और निस्तारित बताया गया; 36 में से 27 राज्य और केंद्रशासित प्रदेश एक दशमलव तक 100 प्रतिशत पर हैं। अंतर सबसे अधिक मणिपुर (69.7 प्रतिशत), असम (79.0), पुडुचेरी (79.8), ओडिशा (95.8) और मध्य प्रदेश (96.5) में है।",
+    "title_hi": "उपचारित और निस्तारित जैव-चिकित्सा अपशिष्ट, 2024",
+    "tags": [
+      "bio-medical waste",
+      "hospital waste",
+      "CPCB",
+      "environment"
     ]
   }
 ]

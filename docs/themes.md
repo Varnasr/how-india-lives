@@ -1,6 +1,6 @@
 # Map themes guide
 
-How India Lives organises 256 maps into 12 thematic sections. Here's what each theme covers and why it matters.
+How India Lives organises 258 maps into 12 thematic sections. Here's what each theme covers and why it matters.
 
 ## 1. Demography (13 maps)
 **Population, urbanisation, migration and linguistic diversity, the basic shape of who lives where.**
