@@ -1,6 +1,6 @@
 # How India Lives documentation
 
-Welcome to the documentation for **How India Lives**, a storytelling-first visual atlas of 259 state-level choropleth maps and 10 curated stories about India's development diversity.
+Welcome to the documentation for **How India Lives**, a storytelling-first visual atlas of 256 state-level choropleth maps and 10 curated stories about India's development diversity.
 
 **Live site:** [howindialives.impactmojo.in](https://howindialives.impactmojo.in)
 
@@ -16,7 +16,7 @@ Welcome to the documentation for **How India Lives**, a storytelling-first visua
 
 ## What is this?
 
-On development outcomes, India behaves like several countries. These 259 maps make that diversity visible, one indicator at a time, across all 28 states and 8 union territories.
+On development outcomes, India behaves like several countries. These 256 maps make that diversity visible, one indicator at a time, across all 28 states and 8 union territories.
 
 The project exists because one-size-fits-all policy doesn't work for a country where:
 - Life expectancy varies by **more than 10 years** between states (SRS 2019-23)

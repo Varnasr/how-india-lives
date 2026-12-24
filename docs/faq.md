@@ -30,7 +30,7 @@ Click **"Explore a state"** in the hero section. Pick any of the 36 states and U
 Agreed. District-level maps are on the [roadmap](roadmap.md). We started with states because:
 - More data sources are available at the state level
 - The state-level story is already under-told
-- It's a manageable starting point for 259 maps
+- It's a manageable starting point for 256 maps
 
 ## Why is some data old (Census 2011)?
 
