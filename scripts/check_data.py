@@ -322,6 +322,21 @@ def main():
             check('map %s carries a data note saying why it has not been updated' % m['id'],
                   len(m.get('data_note', '')) >= 40, 'add data_note to data/maps.json')
 
+    # The year in review sits in the top bar for a limited time. After the date
+    # in YIR_UNTIL (common-header.js) the link is already hidden by the script;
+    # this fails so the constant, the nav entry and this check get removed or the
+    # date is extended on purpose. A placeholder date means the owner has not
+    # given one yet, which is reported but not failed.
+    import datetime
+    hdr = open(os.path.join(ROOT, 'assets/common-header.js'), encoding='utf-8').read()
+    mm = re.search(r"var YIR_UNTIL = '([^']*)'", hdr)
+    check('year-in-review nav expiry constant exists', mm is not None, 'YIR_UNTIL missing in assets/common-header.js')
+    if mm and re.match(r'\d{4}-\d{2}-\d{2}$', mm.group(1)):
+        ist = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
+        check('year-in-review nav entry is within its date (%s)' % mm.group(1),
+              ist.strftime('%Y-%m-%d') <= mm.group(1),
+              'the temporary nav entry has expired: remove YIR_LINK from assets/common-header.js or extend YIR_UNTIL')
+
     # ---------------------------------------------------------------- report
     if errors:
         print('FAIL: %d of %d checks' % (len(errors), checks))

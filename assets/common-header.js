@@ -19,6 +19,13 @@
         { key: 'nav.methodology', label: 'Methodology', href: '/methodology.html', match: ['methodology.html'] }
     ];
 
+    // The year in review is in the bar for a limited time. After this date (the
+    // last day it shows, India time) the link is left out and
+    // scripts/check_data.py fails until this constant and the page are dealt with.
+    var YIR_UNTIL = '__YIR_UNTIL__';
+    var YIR_LINK = { key: 'nav.yir', label: 'Year in review', href: '/year-in-review.html', match: ['year-in-review.html'] };
+    if (YIR_UNTIL.charAt(0) === '_' || new Date().toISOString().slice(0, 10) <= YIR_UNTIL) LOCAL_LINKS.push(YIR_LINK);
+
     var PARENT_LINKS = [
         { key: 'nav.home', label: 'Home', href: 'https://www.impactmojo.in/' },
         { key: 'nav.catalogue', label: 'Catalogue', href: 'https://www.impactmojo.in/catalog' },
@@ -33,6 +40,7 @@
         'nav.interactive': { en: 'Interactive', hi: 'इंटरैक्टिव' },
         'nav.stories': { en: 'Stories', hi: 'कहानियाँ' },
         'nav.methodology': { en: 'Methodology', hi: 'पद्धति' },
+        'nav.yir': { en: 'Year in review', hi: 'वर्ष की समीक्षा' },
         'nav.impactmojo': { en: 'ImpactMojo', hi: 'इम्पैक्टमोजो' },
         'nav.explore': { en: 'Explore the platform', hi: 'मंच देखें' },
         'nav.home': { en: 'Home', hi: 'होम' },
@@ -40,7 +48,7 @@
         'nav.courses': { en: 'Courses', hi: 'पाठ्यक्रम' },
         'nav.specials': { en: 'Specials', hi: 'विशेष' },
         'nav.about': { en: 'About', hi: 'परिचय' },
-        'logo.tagline': { en: 'An ImpactMojo Atlas', hi: 'एक इम्पैक्टमोजो एटलस' },
+        'logo.tagline': { en: 'An ImpactMojo library', hi: 'इम्पैक्टमोजो का एक संग्रह' },
         'lang.toggle': { en: 'हिन्दी', hi: 'EN' }
     };
     var IM = window.IM = window.IM || {};
@@ -103,7 +111,7 @@
             '<a class="im-logo" href="https://www.impactmojo.in">' +
                 // No aria-label: the accessible name has to contain the words on screen, and
                 // "ImpactMojo home" did not contain "How India Lives" (axe, label-content-name-mismatch).
-                '<img src="' + LOGO + '" alt="" width="30" height="30">' +
+                '<span class="im-mark" aria-hidden="true">' + svg('<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>') + '</span>' +
                 '<span class="im-logo-text">' +
                     '<span class="im-logo-main">How India Lives</span>' +
                     '<span class="im-logo-tagline" data-i18n="logo.tagline">' + IM.t('logo.tagline') + '</span>' +

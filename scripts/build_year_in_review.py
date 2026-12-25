@@ -21,7 +21,7 @@ LAUNCH, LAUNCH_KEPT = 205, 159
 
 def load():
     maps = json.load(open(os.path.join(ROOT, 'data/maps.json')))
-    ind = json.load(open(os.path.join(ROOT, 'data/interactive-data.json')))
+    ind = json.load(open(os.path.join(ROOT, 'data/interactive-data.json')))['indicators']
     hi = list(csv.DictReader(open(os.path.join(ROOT, 'data/hindi-review.csv'), encoding='utf-8')))
     return maps, ind, hi
 

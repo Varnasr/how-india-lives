@@ -253,7 +253,9 @@ What the design is, so nobody undoes it by accident:
 - **Rules, not boxes.** A 2px ink rule opens a section and a hairline separates
   items. The four `--shadow-*` tokens are `none` except `--shadow-xl`, which
   only menus and dialogs use. Corners are 2px.
-- **One type family, Inter.** Amaranth is no longer loaded. Labels are small
+- **Black on paper, with Source Serif 4 for titles and reading text** (2 December 2026, to match ImpactLex, Dev Discourses and Dev Case Studies). `--accent-color` is ink (#14171A, #ECEAE4 in dark) and `--on-accent` is the paper, so a button is a black rectangle and a link is distinguished by its underline, not by a colour. Status colours stay. The font files are the ImpactMojo ones in `assets/fonts` (OFL). Hindi keeps the Inter and Noto Sans stack, because Source Serif has no Devanagari. The bar is the library bar: an ink mark, the title in serif, "An ImpactMojo library" under it.
+- **Year in review is in the nav for a limited time.** `YIR_UNTIL` in `assets/common-header.js` is the last day it shows; after it the script drops the link and `check_data.py` fails until the entry and constant are removed or the date is extended. The page itself stays at `/year-in-review.html`. `build_year_in_review.py` once counted the two top-level keys of `interactive-data.json` and printed "It has 2 now"; it reads `['indicators']` now.
+- **Inter** carries labels and controls. Amaranth is no longer loaded. Labels are small
   tracked capitals. JetBrains Mono was tried for labels and dropped the same
   day, because its dotted zero makes "2011" read as code; it is loaded for
   `code` and `kbd` only.

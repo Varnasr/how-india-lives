@@ -42,15 +42,15 @@
   --text-muted:        #595E66;   /* 5.19:1 on --hover-bg, its worst surface */
 
   /* Accents. Each is used as ink AND as a fill under --on-accent. */
-  --accent-color:      #0A5A8A;
+  --accent-color:      #14171A;   /* ink: the libraries are black on paper */
   /* Ink for text painted ON the accent. The accent is dark on a light page and
      light on a dark one, so it cannot carry one ink: white on a bright
      dark-theme accent measured 2.14:1 on every primary button until
      --on-accent existed. A token check that reads ink-on-surface alone cannot
      see this, which is why scripts/check_design.py measures FILLS too. */
-  --on-accent:         #FFFFFF;
-  --accent-hover:      #084569;
-  --secondary-accent:  #4338CA;
+  --on-accent:         #F8F6F1;
+  --accent-hover:      #3D434A;
+  --secondary-accent:  #3D434A;
 
   /* Status */
   --success-color:     #04654A;
@@ -64,9 +64,10 @@
   --shadow-lg: none;
   --shadow-xl: 0 24px 60px -24px rgba(20, 23, 26, 0.35);
 
-  /* Type, shape and rules for assets/site.css. Inter carries display, text and
-     labels; JetBrains Mono is for code only. */
+  /* Type, shape and rules for assets/site.css. Source Serif 4 carries titles and reading text; Inter carries
+     labels and controls; JetBrains Mono is for code only. */
   --font-text:    'Inter', system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif;
+  --font-serif:   'Source Serif 4', Georgia, 'Times New Roman', 'Noto Serif Devanagari', serif;
   --font-label:   var(--font-text);
   --font-mono:    'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
   --radius:       2px;
@@ -110,10 +111,10 @@ html[data-theme="dark"] {
   --text-secondary:    #C6C3BB;
   --text-muted:        #A6A39B;   /* 5.35:1 on --hover-bg */
 
-  --accent-color:      #6CC4F0;
-  --on-accent:         #0B1220;   /* 9.62:1 on the bright dark-theme accent */
-  --accent-hover:      #9AD7F6;
-  --secondary-accent:  #B4BEFA;
+  --accent-color:      #ECEAE4;
+  --on-accent:         #101214;
+  --accent-hover:      #C6C3BB;
+  --secondary-accent:  #C6C3BB;
 
   --success-color:     #4FD6A5;
   --warning-color:     #F5BE4B;
