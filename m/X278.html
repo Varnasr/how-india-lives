@@ -21,13 +21,15 @@
 <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="/assets/tokens.css" rel="stylesheet">
+<link href="/assets/site-chrome/site-chrome.css" rel="stylesheet">
 <link href="/assets/common-header.css" rel="stylesheet">
-<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
+<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ImageObject", "name": "Rice share of cereal consumption, rural households, HCES 2023-24", "caption": "Rice is 54.2 per cent of the cereals eaten per person in rural India (HCES 2023-24, by weight), against 55.4 per cent in 2022-23. In 14 states and territories it is 90 per cent or more, led by Mizoram (99.6), Manipur (99.4) and Nagaland (98.4), while in Rajasthan (3.7), Haryana (7.6) and Punjab (9.3) wheat and coarse grains take most of the plate.", "contentUrl": "https://howindialives.impactmojo.in/maps/economy/X278_Rice_share_of_cereal_consumption_Rural_HCES_2023-24.png", "creditText": "MoSPI HCES 2023-24 (2023-24)", "isPartOf": {"@type": "WebSite", "name": "How India Lives", "url": "https://howindialives.impactmojo.in"}, "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"}</script>
 <style>*{margin:0;padding:0;box-sizing:border-box}</style>
 <link href="/assets/site.css" rel="stylesheet">
 </head>
 <body>
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 <main class="mp">
   <nav class="crumb" aria-label="Breadcrumb"><a href="/index.html">Atlas</a> <span aria-hidden="true">/</span> <a id="pm-section" data-en="Economy" href="/index.html#economy">Economy</a></nav>
@@ -71,7 +73,7 @@
   <p>Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
 </footer>
 <script src="/assets/common-header.js" defer></script>
-<script src="/assets/dyslexia-font.js" data-accent="var(--im-accent)" data-radius="2px" defer></script>
+<script src="/assets/site-chrome/site-chrome.js" defer></script>
 <script>(function(){var HI={"title": "अनाज उपभोग में चावल का हिस्सा (ग्रामीण), HCES 2023-24", "takeaway": "HCES 2023-24 के अनुसार ग्रामीण भारत में प्रति व्यक्ति खाए जाने वाले अनाज (वज़न के हिसाब से) में चावल का हिस्सा 54.2 प्रतिशत है, जबकि 2022-23 में यह 55.4 प्रतिशत था। 14 राज्यों और क्षेत्रों में यह 90 प्रतिशत या उससे अधिक है।", "section": "अर्थव्यवस्था"};function a(){var h=window.IM&&IM.lang==="hi";["title","takeaway","section"].forEach(function(k){var e=document.getElementById("pm-"+k);if(!e||!HI[k])return;e.textContent=h?HI[k]:e.getAttribute("data-en");});document.documentElement.lang=h?"hi":"en";}window.addEventListener("im:langchange",a);if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",a);else a();})();</script>
 </body>
 </html>

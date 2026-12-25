@@ -53,14 +53,15 @@ HEAD_COMMON = """<meta name="theme-color" content="#F8F6F1">
 <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="/assets/tokens.css" rel="stylesheet">
+<link href="/assets/site-chrome/site-chrome.css" rel="stylesheet">
 <link href="/assets/common-header.css" rel="stylesheet">
-<script>(function(){{var s=localStorage.getItem('im-theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');}})();</script>"""
+<script>(function(){{var s=localStorage.getItem('im-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');}})();</script>"""
 
 FOOT = """<footer class="site-footer">
   <p>Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
 </footer>
 <script src="/assets/common-header.js" defer></script>
-<script src="/assets/dyslexia-font.js" data-accent="var(--im-accent)" data-radius="2px" defer></script>"""
+<script src="/assets/site-chrome/site-chrome.js" defer></script>"""
 
 
 def pager_link(m, label, cls):
@@ -135,6 +136,7 @@ def page(m, interactive_id, prev=None, nxt=None):
 <link href="/assets/site.css" rel="stylesheet">
 </head>
 <body>
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 <main class="mp">
   <nav class="crumb" aria-label="Breadcrumb"><a href="/index.html">Atlas</a> <span aria-hidden="true">/</span> <a id="pm-section" data-en="{sect}" href="/index.html#{section}">{sect}</a></nav>
@@ -231,6 +233,7 @@ def index_page(maps):
 <link href="/assets/site.css" rel="stylesheet">
 </head>
 <body>
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 <main class="mp mp-index">
   <h1>All 258 maps</h1>

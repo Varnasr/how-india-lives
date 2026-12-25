@@ -54,6 +54,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <!-- Common ImpactMojo header (shared across all pages) -->
+<link href="assets/site-chrome/site-chrome.css" rel="stylesheet">
 <link href="assets/common-header.css" rel="stylesheet">
 <!-- The first spotlight map is the largest paint on the page. It is named in the HTML so the
      browser starts it at once instead of after data/maps.json has been fetched and parsed.
@@ -64,7 +65,7 @@
 <script>
   // Apply saved theme before paint to avoid a flash of the wrong theme.
   (function(){var s=localStorage.getItem('im-theme');
-    if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))
+    if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))
       document.documentElement.setAttribute('data-theme','dark');})();
 </script>
 
@@ -1594,6 +1595,7 @@ html[data-theme="dark"] .about-trigger-btn:hover { background: rgba(0,0,0,0.1); 
 <a href="#main" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" tabindex="0">Skip to content</a>
 
 <!-- Common ImpactMojo header (injected by assets/common-header.js) -->
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 
 <!-- Hero -->
@@ -2834,6 +2836,6 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script src="assets/common-header.js" defer></script>
-<script src="assets/dyslexia-font.js" data-accent="var(--im-accent)" data-radius="2px" defer></script>
+<script src="assets/site-chrome/site-chrome.js" defer></script>
 </body>
 </html>
