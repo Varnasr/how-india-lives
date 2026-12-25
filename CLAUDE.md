@@ -307,6 +307,11 @@ Edit the originals in the ImpactMojo repository, run
   `system` under `im-theme`, sets `data-theme` on `<html>` and sends `im:theme`.
   A script in `<head>` that sets the theme before first paint must treat
   `system` as no choice.
+- Google Analytics loads only after the reader presses Accept on the notice the
+  bar shows (`assets/site-chrome/ga-load.js`). The choice is kept in `im-analytics-consent`, and
+  "Cookie settings" in the bar's Aa panel asks again. A page with analytics needs
+  `ga-load.js` and the consent default before `gtag('config')`. Never put a
+  googletagmanager tag in a page. `scripts/check_data.py` checks this.
 - Log in always looks signed out here, because the session belongs to
   www.impactmojo.in.
 - `scripts/build_map_pages.py` writes the slot into every map page.

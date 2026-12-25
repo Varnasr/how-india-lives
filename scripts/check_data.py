@@ -355,6 +355,25 @@ def main():
         check('the bar\'s %s is present' % ref, os.path.isfile(os.path.join(ROOT, 'assets/site-chrome', ref)),
               'site-chrome.css names a file that is not here')
 
+    # Google Analytics loads only after the reader accepts. A tag put back in a
+    # page would load it for everybody, and nothing on the page would show it.
+    asked = 0
+    for path in sorted(glob.glob(os.path.join(ROOT, '*.html')) + glob.glob(os.path.join(ROOT, 'm', '*.html'))):
+        text = open(path, encoding='utf-8').read()
+        name = os.path.relpath(path, ROOT)
+        has = "gtag('config'" in text
+        asked += has
+        check('%s waits for consent before analytics' % name,
+              not re.search(r'<script[^>]+src="https://www\.googletagmanager\.com', text)
+              and (not has or ('src="assets/site-chrome/ga-load.js" defer' in text
+                               and "gtag('consent','default'" in text.split("gtag('config'")[0])),
+              'use assets/site-chrome/ga-load.js and set the consent default before config')
+    check('some page has analytics to ask about', asked > 0, 'the check above looked at nothing')
+    loader = open(os.path.join(ROOT, 'assets/site-chrome/ga-load.js'), encoding='utf-8').read()
+    check('the analytics loader waits for the reader', 'if (granted()) window.imLoadGA();' in loader, 'ga-load.js changed')
+    script = open(os.path.join(ROOT, 'assets/site-chrome/site-chrome.js'), encoding='utf-8').read()
+    check('the bar asks the reader', 'if (GUEST) { if (HAS_GA) injectConsent(); return; }' in script, 'site-chrome.js changed')
+
     # ---------------------------------------------------------------- report
     if errors:
         print('FAIL: %d of %d checks' % (len(errors), checks))
