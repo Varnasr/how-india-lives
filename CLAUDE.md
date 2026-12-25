@@ -506,3 +506,19 @@ named published or kept back. GitHub Pages served the site until 2026-10-12.
 ## MNRE and bio-medical waste (December 2026)
 
 `data/mospi/mnre-total-2026-10.json` replaced the July file: October 2026 is the newest month MoSPI's MNRE series holds, read with the MCP tool because the REST path was not reachable from the sandbox. The August to October All India totals (295,554, 299,247 and 303,463 MW) rise about 1.2 per cent a month, so a refresh moves every per-person figure a little and none of the ranking. `scripts/build_bmw_indicators.py` adds X304 (bio-medical waste generated per person) and X305 (share treated and disposed) from MoSPI's BMW dataset for 2024. Chandigarh reads far above every other state because a regional referral hospital is counted against a small resident population, and the source says nothing about what happens to waste that is not treated.
+
+## One row, one footer and full width across the ImpactMojo sites (25 December 2026)
+
+The ten sites listed on impactmojo.in/live-projects.html share the ImpactMojo
+bar, the row under it (mark, name, this site's pages) and the footer, at the
+owner's request. The row and footer rules are `.sr-row` and `.sr-foot`, from
+`css/site-row.css` in the ImpactMojo repository, which `sync-guest-chrome.py`
+adds to the end of the copied `site-chrome.css`. Change them there.
+- This site keeps its own header (`assets/common-header.*`) for the language switch, set to the same height, mark and name. The footer is in each page and in `scripts/build_map_pages.py`.
+- Everything runs the width of the window with `--im-edge` at each side, so the
+  bar, the row, the page and the footer line up. Do not bring back a centred
+  container. Introductions and notes stop at 72rem.
+- The device, light and dark buttons are always visible in the bar, except
+  under 380px where one button steps through them. The bar's menu folds at 1220px.
+- The list of sister sites in the footer is filled by the bar's script into
+  `[data-im-family]`; without JavaScript it is one link to the list.

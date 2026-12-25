@@ -106,7 +106,7 @@ body {
 html[data-theme="dark"] .header { background: rgba(248, 250, 252, 0.95); }
 
 .nav-container {
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     padding: 0 20px;
     display: flex;
@@ -215,7 +215,7 @@ html[data-theme="dark"] .theme-btn:hover { background: rgba(0,0,0,0.1); color: #
     pointer-events: none;
 }
 .hero-inner {
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -387,7 +387,7 @@ html[data-theme="dark"] .theme-btn:hover { background: rgba(0,0,0,0.1); color: #
 .section-nav ul {
     display: flex;
     list-style: none;
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     gap: 4px;
     padding: 8px 0;
@@ -426,7 +426,7 @@ html[data-theme="dark"] .theme-btn:hover { background: rgba(0,0,0,0.1); color: #
 
 /* ── FILTER BAR ── */
 .filter-bar {
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     padding: 20px 24px 0;
     display: flex;
@@ -533,7 +533,7 @@ html[data-theme="dark"] .theme-btn:hover { background: rgba(0,0,0,0.1); color: #
 
 /* ── SECTIONS ── */
 .section {
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     padding: 48px 24px 32px;
 }
@@ -739,7 +739,6 @@ html[data-theme="dark"] .theme-btn:hover { background: rgba(0,0,0,0.1); color: #
     letter-spacing: 0.3px;
 }
 footer p a,
-.site-footer p a,
 .hero-text p a {
     text-decoration: underline;
     text-underline-offset: 0.18em;
@@ -755,7 +754,7 @@ footer p a,
 
 /* ── CURATED COLLECTIONS ── */
 .collections-section {
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     padding: 28px 24px 12px;
 }
@@ -829,7 +828,7 @@ footer p a,
 
 /* ── MAP OF THE WEEK ── */
 .motw-banner {
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -996,7 +995,7 @@ footer p a,
 
 /* State profile banner */
 .state-profile-banner {
-    max-width: 1280px;
+    max-width: none;
     margin: 0 auto;
     padding: 20px 24px;
     display: none;
@@ -1387,22 +1386,6 @@ html[data-theme="dark"] .about-trigger-btn:hover { background: rgba(0,0,0,0.1); 
 .fullscreen-img img { max-width: 98%; max-height: 95vh; }
 
 /* ── FOOTER ── */
-.site-footer {
-    text-align: center;
-    padding: 48px 24px;
-    border-top: 1px solid var(--border-color);
-    margin-top: 48px;
-}
-.site-footer p {
-    color: var(--text-muted);
-    font-size: 0.82rem;
-    margin-bottom: 6px;
-}
-.site-footer a {
-    color: var(--accent-color);
-    text-decoration: none;
-}
-.site-footer a:hover { text-decoration: underline; }
 
 /* ── RESPONSIVE ── */
 @media (max-width: 768px) {
@@ -1501,8 +1484,6 @@ html[data-theme="dark"] .about-trigger-btn:hover { background: rgba(0,0,0,0.1); 
     .related-maps-grid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
     .related-map-item span { font-size: 0.6rem; padding: 4px 6px; }
 
-    .site-footer { padding: 24px 16px; }
-    .site-footer p { font-size: 0.72rem; }
 }
 
 @media (max-width: 480px) {
@@ -1559,8 +1540,6 @@ html[data-theme="dark"] .about-trigger-btn:hover { background: rgba(0,0,0,0.1); 
     .motw-title { font-size: 0.82rem; }
     .motw-takeaway { font-size: 0.7rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
 
-    .site-footer { padding: 20px 10px; margin-top: 20px; }
-    .site-footer p { font-size: 0.68rem; }
 }
 /* ── PRINT ── */
 @media print {
@@ -1568,7 +1547,7 @@ html[data-theme="dark"] .about-trigger-btn:hover { background: rgba(0,0,0,0.1); 
     .state-profile-banner, .hero-actions, .hero-stats, .hero-spotlight,
     .about-overlay, .detail-overlay, .state-overlay, .fullscreen-img,
     .expand-btn-wrap, .question-pills, .theme-selector, .nav-right,
-    .detail-actions, .related-maps, .site-footer { display: none !important; }
+    .detail-actions, .related-maps { display: none !important; }
     .hero { padding: 20px; border: none; }
     .hero-text .subtitle { display: block !important; }
     body { border: none; }
@@ -1820,21 +1799,37 @@ html[data-theme="dark"] .about-trigger-btn:hover { background: rgba(0,0,0,0.1); 
 </div>
 
 <!-- Footer -->
-<footer class="site-footer">
-    <p id="source-spotlight" style="font-size:0.78rem;color:var(--accent-color);margin-bottom:12px;"></p>
-    <p>Data work by <strong>Varna</strong></p>
-    <p><a href="m/index.html">Browse all 258 maps</a> &middot; <a href="explore.html">Interactive atlas</a> &middot; <a href="methodology.html">Full methodology</a> &middot; <a href="stories.html">Stories</a></p>
-    <div id="newsletter-signup" style="margin:20px auto;max-width:400px;">
+<footer class="sr-foot">
+  <div class="sr-cols">
+    <div><span class="sr-name">How India Lives</span><p>State-level maps showing how differently India's states live.</p><p id="source-spotlight"></p><div id="newsletter-signup" style="margin:20px auto;max-width:400px;">
         <p style="font-size:0.82rem;font-weight:600;margin-bottom:8px;">Get the map of the week in your inbox</p>
         <form onsubmit="subscribeNewsletter(event)" style="display:flex;gap:8px;">
             <input type="email" id="newsletter-email" aria-label="Your email address" placeholder="your@email.com" required style="flex:1;padding:8px 12px;border:1px solid var(--border-color);border-radius:6px;font-size:0.82rem;background:var(--card-bg);color:var(--text-primary);font-family:inherit;">
             <button type="submit" style="padding:8px 16px;background:var(--accent-color);color:var(--on-accent);border:none;border-radius:6px;font-family:'Inter',sans-serif;font-size:0.78rem;font-weight:600;cursor:pointer;">Subscribe</button>
         </form>
         <p id="newsletter-msg" style="font-size:0.72rem;color:var(--text-muted);margin-top:6px;"></p>
-    </div>
-    <p>Part of <a href="https://www.impactmojo.in">ImpactMojo</a>, free development education for South Asia</p>
-    <p>Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
-    <p style="margin-top:12px;font-size:0.72rem;">&copy; 2026 How India Lives. Data sourced from official government publications. Maps are pedagogical tools. For figures to cite, use the source publications.</p>
+    </div></div>
+    <nav aria-label="This site"><h2>This site</h2><div class="sr-links">
+      <a href="m/index.html">All 258 maps</a>
+      <a href="explore.html">Interactive atlas</a>
+      <a href="stories.html">Stories</a>
+      <a href="methodology.html">Methodology</a>
+      <a href="year-in-review.html">The year in review, 2026</a>
+    </div></nav>
+    <nav aria-label="Other ImpactMojo sites"><h2>Other ImpactMojo sites</h2><div class="sr-links is-wide" data-im-family><a href="https://www.impactmojo.in/live-projects.html">All sites</a></div></nav>
+    <nav aria-label="ImpactMojo"><h2>ImpactMojo</h2><div class="sr-links">
+      <a href="https://www.impactmojo.in/">Home</a>
+      <a href="https://www.impactmojo.in/dataverse.html">Dataverse</a>
+      <a href="https://www.impactmojo.in/live-projects.html">All sites</a>
+      <a href="https://www.impactmojo.in/privacy-policy.html">Privacy policy</a>
+      <a href="https://www.impactmojo.in/terms-of-service.html">Terms of service</a>
+    </div></nav>
+  </div>
+  <p class="sr-note">Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
+  <div class="sr-base">
+    <span>&copy; 2026 How India Lives. Data work by Varna. Part of <a href="https://www.impactmojo.in">ImpactMojo</a>.</span>
+    <span>Data from official government publications. The maps are for teaching. For figures to cite, use the source publications.</span>
+  </div>
 </footer>
 
 <script>

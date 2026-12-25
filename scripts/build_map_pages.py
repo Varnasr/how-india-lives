@@ -58,8 +58,30 @@ HEAD_COMMON = """<meta name="theme-color" content="#F8F6F1">
 <link href="/assets/common-header.css" rel="stylesheet">
 <script>(function(){{var s=localStorage.getItem('im-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');}})();</script>"""
 
-FOOT = """<footer class="site-footer">
-  <p>Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
+FOOT = """<footer class="sr-foot">
+  <div class="sr-cols">
+    <div><span class="sr-name">How India Lives</span><p>State-level maps showing how differently India's states live.</p></div>
+    <nav aria-label="This site"><h2>This site</h2><div class="sr-links">
+      <a href="/m/index.html">All 258 maps</a>
+      <a href="/explore.html">Interactive atlas</a>
+      <a href="/stories.html">Stories</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/year-in-review.html">The year in review, 2026</a>
+    </div></nav>
+    <nav aria-label="Other ImpactMojo sites"><h2>Other ImpactMojo sites</h2><div class="sr-links is-wide" data-im-family><a href="https://www.impactmojo.in/live-projects.html">All sites</a></div></nav>
+    <nav aria-label="ImpactMojo"><h2>ImpactMojo</h2><div class="sr-links">
+      <a href="https://www.impactmojo.in/">Home</a>
+      <a href="https://www.impactmojo.in/dataverse.html">Dataverse</a>
+      <a href="https://www.impactmojo.in/live-projects.html">All sites</a>
+      <a href="https://www.impactmojo.in/privacy-policy.html">Privacy policy</a>
+      <a href="https://www.impactmojo.in/terms-of-service.html">Terms of service</a>
+    </div></nav>
+  </div>
+  <p class="sr-note">Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
+  <div class="sr-base">
+    <span>&copy; 2026 How India Lives. Data work by Varna. Part of <a href="https://www.impactmojo.in">ImpactMojo</a>.</span>
+    <span>Data from official government publications. The maps are for teaching. For figures to cite, use the source publications.</span>
+  </div>
 </footer>
 <script src="/assets/common-header.js" defer></script>
 <script src="/assets/site-chrome/site-chrome.js" defer></script>"""
