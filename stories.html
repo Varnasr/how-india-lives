@@ -10,10 +10,11 @@
 <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#F8F6F1">
+<link href="assets/site-chrome/site-chrome.css" rel="stylesheet">
 <link href="assets/common-header.css" rel="stylesheet">
 <script>
   (function(){var s=localStorage.getItem('im-theme');
-    if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))
+    if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))
       document.documentElement.setAttribute('data-theme','dark');})();
 </script>
 <link rel="stylesheet" href="/assets/tokens.css">
@@ -317,6 +318,7 @@ body.show-all .story-separator { display: block; }
 <body>
 
 <!-- Common ImpactMojo header (injected by assets/common-header.js) -->
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 <div class="story-progress" id="story-progress"></div>
 
@@ -1068,13 +1070,6 @@ body.show-all .story-separator { display: block; }
 </footer>
 
 <script>
-// Theme
-(function(){
-    const saved = localStorage.getItem('im-theme');
-    if (saved === 'dark') document.documentElement.setAttribute('data-theme','dark');
-    else if (window.matchMedia('(prefers-color-scheme:dark)').matches) document.documentElement.setAttribute('data-theme','dark');
-})();
-
 // Story routing: show only the selected story
 function showStory() {
     const hash = location.hash.slice(1);
@@ -1176,6 +1171,6 @@ if (indexSection) {
 showStory();
 </script>
 <script src="assets/common-header.js" defer></script>
-<script src="assets/dyslexia-font.js" data-accent="var(--im-accent)" data-radius="2px" defer></script>
+<script src="assets/site-chrome/site-chrome.js" defer></script>
 </body>
 </html>

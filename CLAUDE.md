@@ -263,11 +263,12 @@ What the design is, so nobody undoes it by accident:
   glow, chip and tile tokens of October 2026 are gone.
 - **Hindi.** `html:lang(hi)` drops letter-spacing everywhere and raises line
   height. The site name stays in Latin script and keeps its tracking.
-- **The bar** (`assets/common-header.*`) is 60px tall, and every page and the
-  sticky theme tabs assume that height. The language switch, a theme switch
-  and the reading-font button are in the bar at every width. Below 900px the
-  three-way theme group is in the menu and one button in the bar flips light
-  and dark. Below 420px the logo image is dropped so the row fits 320px.
+- **Two bars since 25 December 2026.** The first is the ImpactMojo bar (next
+  section). The site's own bar (`assets/common-header.*`) sits under it, is 60px
+  tall and sticks to the top once the first has scrolled away. It holds the site
+  name, the pages, the language switch and, below 900px, the menu button. The
+  theme and the reading font moved to the ImpactMojo bar, and so did the links
+  to the rest of ImpactMojo. The home page's sticky theme tabs assume the 60px.
 - **The map pages carry structure only.** `scripts/build_map_pages.py` writes
   the markup (`.mp` classes), a previous and next link in `data/maps.json`
   order, and no page styles. A change to their look is an edit to `site.css`
@@ -293,6 +294,26 @@ because `.map-card` (flex) is declared after `.map-card-lead` (grid).
 
 Measured on 21 November 2026 at 390x844: the top of the first map on the home
 page moved from 446px to 231px, and its bottom edge from 646px to 433px.
+
+## The top bar and the look come from ImpactMojo
+
+Since 25 December 2026 the page opens with the ImpactMojo top bar. It fills
+`<div class="im-bar-slot" data-im-bar data-theme-key="im-theme">`; without
+JavaScript the slot shows one link to impactmojo.in. `assets/site-chrome/` is a copy.
+Edit the originals in the ImpactMojo repository, run
+`python3 scripts/sync-guest-chrome.py` there, and commit the result here.
+
+- The bar owns the theme and the reading font. It keeps `light`, `dark` or
+  `system` under `im-theme`, sets `data-theme` on `<html>` and sends `im:theme`.
+  A script in `<head>` that sets the theme before first paint must treat
+  `system` as no choice.
+- Log in always looks signed out here, because the session belongs to
+  www.impactmojo.in.
+- `scripts/build_map_pages.py` writes the slot into every map page.
+- The files are precached in `sw.js`. Raise `CACHE_NAME` after a sync, or a
+  returning visitor keeps the old bar.
+- `scripts/check_data.py` fails if the slot, a file or the theme key
+  goes missing. It was fault-injected.
 
 ## The palette was written eight times and every copy was failing
 

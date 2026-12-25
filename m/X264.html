@@ -21,13 +21,15 @@
 <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="/assets/tokens.css" rel="stylesheet">
+<link href="/assets/site-chrome/site-chrome.css" rel="stylesheet">
 <link href="/assets/common-header.css" rel="stylesheet">
-<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
+<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ImageObject", "name": "Government health spending per person, NHA 2022-23", "caption": "Government agencies spend Rs 5,913 per person on health in Himachal Pradesh, Rs 3,916 in Jammu and Kashmir and Rs 3,592 in Kerala, against Rs 1,056 in Bihar, Rs 1,419 in Uttar Pradesh and Rs 1,536 in Jharkhand. Only 21 states are covered.", "contentUrl": "https://howindialives.impactmojo.in/maps/health/X264_Government_health_spending_per_person_NHA_2022-23.png", "creditText": "National Health Accounts 2022-23 (2022-23)", "isPartOf": {"@type": "WebSite", "name": "How India Lives", "url": "https://howindialives.impactmojo.in"}, "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"}</script>
 <style>*{margin:0;padding:0;box-sizing:border-box}</style>
 <link href="/assets/site.css" rel="stylesheet">
 </head>
 <body>
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 <main class="mp">
   <nav class="crumb" aria-label="Breadcrumb"><a href="/index.html">Atlas</a> <span aria-hidden="true">/</span> <a id="pm-section" data-en="Health" href="/index.html#health">Health</a></nav>
@@ -71,7 +73,7 @@
   <p>Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
 </footer>
 <script src="/assets/common-header.js" defer></script>
-<script src="/assets/dyslexia-font.js" data-accent="var(--im-accent)" data-radius="2px" defer></script>
+<script src="/assets/site-chrome/site-chrome.js" defer></script>
 <script>(function(){var HI={"title": "प्रति व्यक्ति सरकारी स्वास्थ्य व्यय, NHA 2022-23", "takeaway": "हिमाचल प्रदेश में सरकारी एजेंसियाँ प्रति व्यक्ति 5,913 रुपये स्वास्थ्य पर खर्च करती हैं, जम्मू और कश्मीर में 3,916 और केरल में 3,592, जबकि बिहार में 1,056, उत्तर प्रदेश में 1,419 और झारखंड में 1,536। केवल 21 राज्य शामिल हैं।", "section": "स्वास्थ्य"};function a(){var h=window.IM&&IM.lang==="hi";["title","takeaway","section"].forEach(function(k){var e=document.getElementById("pm-"+k);if(!e||!HI[k])return;e.textContent=h?HI[k]:e.getAttribute("data-en");});document.documentElement.lang=h?"hi":"en";}window.addEventListener("im:langchange",a);if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",a);else a();})();</script>
 </body>
 </html>

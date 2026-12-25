@@ -337,6 +337,24 @@ def main():
               ist.strftime('%Y-%m-%d') <= mm.group(1),
               'the temporary nav entry has expired: remove YIR_LINK from assets/common-header.js or extend YIR_UNTIL')
 
+    # The ImpactMojo bar is a copied script and stylesheet (assets/site-chrome). A
+    # page that lacks them, or whose head script reads another theme key than the
+    # bar writes, renders without an error.
+    import glob
+    for path in sorted(glob.glob(os.path.join(ROOT, '*.html')) + glob.glob(os.path.join(ROOT, 'm', '*.html'))):
+        text = open(path, encoding='utf-8').read()
+        name = os.path.relpath(path, ROOT)
+        slot = re.search(r'<div class="im-bar-slot" data-im-bar data-theme-key="([^"]+)"', text)
+        refs = re.findall(r'(?:src|href)="/?(assets/site-chrome/site-chrome\.(?:js|css))"', text)
+        check('%s carries the ImpactMojo bar' % name,
+              bool(slot) and len(refs) == 2 and all(os.path.isfile(os.path.join(ROOT, r)) for r in refs)
+              and "localStorage.getItem('%s')" % slot.group(1) in text.split('</head>')[0],
+              'needs the slot, both assets/site-chrome files, and one theme key in the head script and the slot')
+    bar = open(os.path.join(ROOT, 'assets/site-chrome/site-chrome.css'), encoding='utf-8').read()
+    for ref in re.findall(r"url\('([^']+)'\)", bar):
+        check('the bar\'s %s is present' % ref, os.path.isfile(os.path.join(ROOT, 'assets/site-chrome', ref)),
+              'site-chrome.css names a file that is not here')
+
     # ---------------------------------------------------------------- report
     if errors:
         print('FAIL: %d of %d checks' % (len(errors), checks))

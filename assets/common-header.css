@@ -4,22 +4,27 @@
    assets/common-header.js injects the markup into <div id="im-common-header">.
    The palette lives in assets/tokens.css, which every page links.
 
-   November 2026: the bar is flat paper with a hairline under it. The language
-   switch, the theme switch and the reading-font button stay in the bar at
-   every width. Before this, a phone showed the logo, the menu button and the
-   font button, and the other two were inside the menu. Measured at 320px:
-   the row fits with the logo image dropped below 420px.
+   The bar is flat paper with a hairline under it. It holds this site's pages
+   and the language switch. The theme and the reading font are in the
+   ImpactMojo bar above it (assets/site-chrome), which scrolls away while this
+   one sticks.
 
-   The bar stays 60px tall. Every page pads its content for that height and
-   the home page's section tabs stick at top: 60px.
+   The bar stays 60px tall. Every page pads its content for that height, so it
+   takes no room of its own (the negative margin), and the home page's section
+   tabs stick at top: 60px.
    Namespaced .im-* so it never collides with page-level styles.
    ========================================================================== */
 
-.im-header {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 1200;
+#im-common-header {
+    position: sticky;
+    top: 0;
+    /* under the ImpactMojo bar's menus (1200), over the page */
+    z-index: 1190;
+    box-sizing: border-box;
     height: 60px;
+    margin-bottom: -60px;
+}
+.im-header {
     background: var(--im-header-bg);
     border-bottom: 1px solid var(--im-header-border);
 }
@@ -81,8 +86,7 @@
     height: 100%;
 }
 .im-links > li { position: relative; display: flex; align-items: center; }
-.im-links a,
-.im-dropdown-toggle {
+.im-links a {
     font-family: var(--font-text, 'Inter', system-ui, sans-serif);
     font-size: 0.88rem;
     font-weight: 500;
@@ -101,7 +105,6 @@
     min-height: 40px;
 }
 .im-links a:hover,
-.im-dropdown-toggle:hover,
 .im-links a:focus-visible { color: var(--im-header-text); text-decoration: underline; text-underline-offset: 0.3em; }
 .im-links a.im-active { color: var(--im-header-text); font-weight: 700; }
 /* The current page is marked by a rule that sits on the bar's own hairline. */
@@ -112,74 +115,8 @@
     height: 2px;
     background: var(--im-header-text);
 }
-.im-dropdown-arrow { width: 13px; height: 13px; transition: transform .15s; }
-.im-has-dropdown.im-open .im-dropdown-arrow { transform: rotate(180deg); }
-
-/* ── Dropdown menu ── */
-.im-dropdown {
-    position: absolute;
-    top: 100%;
-    right: 0;
-    min-width: 220px;
-    background: var(--im-header-menu-bg);
-    border: 1px solid var(--im-header-text);
-    border-radius: var(--radius, 2px);
-    box-shadow: var(--shadow-xl);
-    padding: 6px;
-    list-style: none;
-    margin: 0;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity .15s, visibility .15s;
-}
-.im-has-dropdown.im-open .im-dropdown { opacity: 1; visibility: visible; }
-.im-dropdown li a {
-    display: block;
-    width: 100%;
-    padding: 9px 12px;
-    font-size: 0.88rem;
-    color: var(--im-header-text);
-}
-.im-dropdown li a:hover { background: var(--im-header-hover-bg); text-decoration: none; }
-.im-dropdown-label {
-    display: block;
-    padding: 8px 12px 6px;
-    font-family: var(--font-label, sans-serif);
-    font-size: 0.66rem;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--im-header-muted);
-}
-.im-dropdown .im-ext::after { content: " \2197"; font-size: 0.8em; }
-
-/* ── Right-side controls: language, theme, reading font, menu ── */
+/* ── Right-side controls: language, menu ── */
 .im-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-.im-links > li.im-menu-extra { display: none; }
-
-.im-theme {
-    display: flex;
-    border: 1px solid var(--im-header-border);
-    border-radius: var(--radius, 2px);
-}
-.im-theme-btn,
-.im-theme-quick {
-    background: transparent;
-    border: none;
-    color: var(--im-header-muted);
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px; height: 36px;
-    border-radius: 0;
-}
-.im-theme-btn + .im-theme-btn { border-left: 1px solid var(--im-header-border); }
-.im-theme-btn:hover, .im-theme-quick:hover { color: var(--im-header-text); background: var(--im-header-hover-bg); }
-.im-theme-btn.im-active { background: var(--im-header-text); color: var(--im-header-bg); }
-.im-theme-btn svg, .im-theme-quick svg { width: 16px; height: 16px; }
-.im-theme-quick { display: none; border: 1px solid var(--im-header-border); border-radius: var(--radius, 2px); }
-
 .im-lang {
     font-family: var(--font-text, 'Inter', system-ui, sans-serif);
     font-size: 0.82rem;
@@ -195,9 +132,6 @@
     white-space: nowrap;
 }
 .im-lang:hover { border-color: var(--im-header-text); }
-
-/* The reading-font button (assets/dyslexia-font.js) joins this row. */
-.im-actions { --dys-min-size: 38px; --dys-idle-border: var(--im-header-border); --dys-idle-opacity: 1; --dys-radius: 2px; }
 
 /* ── Menu button ── */
 .im-burger {
@@ -228,7 +162,7 @@
     .im-nav { padding: 0 16px; gap: 10px; }
     .im-burger { display: flex; }
     .im-links {
-        position: fixed;
+        position: absolute;
         top: 60px; left: 0; right: 0;
         height: auto;
         flex-direction: column;
@@ -238,7 +172,7 @@
         border-bottom: 2px solid var(--im-header-text);
         box-shadow: var(--shadow-xl);
         padding: 6px 16px 16px;
-        max-height: calc(100vh - 60px);
+        max-height: calc(100vh - 106px);
         overflow-y: auto;
         opacity: 0;
         visibility: hidden;
@@ -246,23 +180,9 @@
     }
     .im-header.im-menu-open .im-links { opacity: 1; visibility: visible; }
     .im-links > li { display: block; border-bottom: 1px solid var(--im-header-border); }
-    .im-links a, .im-dropdown-toggle { width: 100%; font-size: 1rem; padding: 13px 0; min-height: 48px; color: var(--im-header-text); }
+    .im-links a { width: 100%; font-size: 1rem; padding: 13px 0; min-height: 48px; color: var(--im-header-text); }
     .im-links a.im-active::after { display: none; }
-    .im-dropdown {
-        position: static;
-        opacity: 1; visibility: visible;
-        box-shadow: none; border: none; background: none;
-        min-width: 0; padding: 0 0 8px 12px;
-        display: none;
-    }
-    .im-has-dropdown.im-open .im-dropdown { display: block; }
     .im-logo-tagline { display: none; }
-
-    /* The three-way theme group moves into the menu; the one-button switch takes its place. */
-    .im-actions .im-theme { display: none; }
-    .im-theme-quick { display: flex; width: 38px; height: 38px; }
-    .im-links > li.im-menu-extra { display: flex; align-items: center; gap: 12px; padding: 14px 0 0; border-bottom: 0; }
-    .im-menu-extra .im-lang { display: none; }
 }
 @media (max-width: 420px) {
     .im-nav { padding: 0 12px; gap: 6px; }
@@ -276,5 +196,17 @@
 }
 
 /* Devanagari has no capitals and its conjuncts break under tracking. */
-html:lang(hi) .im-logo-tagline,
-html:lang(hi) .im-dropdown-label { letter-spacing: 0; font-family: var(--font-text, sans-serif); }
+html:lang(hi) .im-logo-tagline { letter-spacing: 0; font-family: var(--font-text, sans-serif); }
+
+/* ── Reading font ──
+   OpenDyslexic (SIL OFL 1.1, licence in /fonts). The Aa button in the
+   ImpactMojo bar sets the class; nothing downloads until a reader turns it on.
+   These are the rules assets/dyslexia-font.js writes, which docs/ still uses. */
+@font-face { font-family: 'OpenDyslexic'; font-weight: 400; font-style: normal; font-display: swap; src: url('../fonts/opendyslexic-400.woff2') format('woff2'); }
+@font-face { font-family: 'OpenDyslexic'; font-weight: 700; font-style: normal; font-display: swap; src: url('../fonts/opendyslexic-700.woff2') format('woff2'); }
+@font-face { font-family: 'OpenDyslexic'; font-weight: 400; font-style: italic; font-display: swap; src: url('../fonts/opendyslexic-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'OpenDyslexic'; font-weight: 700; font-style: italic; font-display: swap; src: url('../fonts/opendyslexic-700-italic.woff2') format('woff2'); }
+html.dyslexic-font, html.dyslexic-font * { font-family: 'OpenDyslexic', Verdana, Tahoma, sans-serif !important; }
+html.dyslexic-font :is(code, pre, kbd, samp) { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important; }
+html.dyslexic-font :is(p, li, dd, dt, blockquote, figcaption, td, th) { line-height: 1.7 !important; letter-spacing: .04em !important; word-spacing: .16em !important; }
+html.dyslexic-font :is(p, li, blockquote) { text-align: left !important; }

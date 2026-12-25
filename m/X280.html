@@ -21,13 +21,15 @@
 <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="/assets/tokens.css" rel="stylesheet">
+<link href="/assets/site-chrome/site-chrome.css" rel="stylesheet">
 <link href="/assets/common-header.css" rel="stylesheet">
-<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
+<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ImageObject", "name": "Maternal mortality ratio, SRS 2022-24", "caption": "SRS puts India's maternal mortality ratio at 87 per 100,000 live births for 2022-24, one lower than 88 in 2021-23. Uttar Pradesh (154), Madhya Pradesh (135) and Chhattisgarh and Odisha (124 each) are highest. Kerala (24), Tamil Nadu (25), Maharashtra (37) and Andhra Pradesh (39) are lowest. Uttar Pradesh's 95 per cent interval (115 to 192) lies wholly above Kerala's (0 to 50).", "contentUrl": "https://howindialives.impactmojo.in/maps/health/X280_Maternal_mortality_ratio_SRS_2022-24.png", "creditText": "ORGI, SRS Special Bulletin on Maternal Mortality (2022-24)", "isPartOf": {"@type": "WebSite", "name": "How India Lives", "url": "https://howindialives.impactmojo.in"}, "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"}</script>
 <style>*{margin:0;padding:0;box-sizing:border-box}</style>
 <link href="/assets/site.css" rel="stylesheet">
 </head>
 <body>
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 <main class="mp">
   <nav class="crumb" aria-label="Breadcrumb"><a href="/index.html">Atlas</a> <span aria-hidden="true">/</span> <a id="pm-section" data-en="Health" href="/index.html#health">Health</a></nav>
@@ -71,7 +73,7 @@
   <p>Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
 </footer>
 <script src="/assets/common-header.js" defer></script>
-<script src="/assets/dyslexia-font.js" data-accent="var(--im-accent)" data-radius="2px" defer></script>
+<script src="/assets/site-chrome/site-chrome.js" defer></script>
 <script>(function(){var HI={"title": "मातृ मृत्यु अनुपात, SRS 2022-24", "takeaway": "SRS के अनुसार 2022-24 में भारत का मातृ मृत्यु अनुपात प्रति 1,00,000 जीवित जन्म पर 87 है, जो 2021-23 के 88 से एक कम है। उत्तर प्रदेश (154), मध्य प्रदेश (135) तथा छत्तीसगढ़ और ओडिशा (124) सबसे ऊपर हैं। केरल (24), तमिलनाडु (25), महाराष्ट्र (37) और आंध्र प्रदेश (39) सबसे नीचे हैं।", "section": "स्वास्थ्य"};function a(){var h=window.IM&&IM.lang==="hi";["title","takeaway","section"].forEach(function(k){var e=document.getElementById("pm-"+k);if(!e||!HI[k])return;e.textContent=h?HI[k]:e.getAttribute("data-en");});document.documentElement.lang=h?"hi":"en";}window.addEventListener("im:langchange",a);if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",a);else a();})();</script>
 </body>
 </html>

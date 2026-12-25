@@ -21,13 +21,15 @@
 <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link href="/assets/tokens.css" rel="stylesheet">
+<link href="/assets/site-chrome/site-chrome.css" rel="stylesheet">
 <link href="/assets/common-header.css" rel="stylesheet">
-<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(!s&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
+<script>(function(){var s=localStorage.getItem('im-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ImageObject", "name": "Net irrigated area as a share of net sown area, 2023-24", "caption": "Provisional figures for 2023-24 put 59.3 per cent of India's net sown area under irrigation, against 56.4 per cent in 2022-23. Puducherry and Punjab are at 100.0 per cent, then Haryana (91.7), Delhi (89.3), Uttar Pradesh (83.4) and Madhya Pradesh (81.5). Mizoram (6.1), Sikkim (15.7), Assam (17.0), Himachal Pradesh and Kerala (21.3 each) and Jharkhand (22.1) are lowest. The old claim that Jharkhand irrigates under 10 per cent does not hold: it is 22.1 here and 19.7 in 2022-23.", "contentUrl": "https://howindialives.impactmojo.in/maps/environment/X283_Net_irrigated_share_of_net_sown_area_RBI_2023-24.png", "creditText": "RBI Handbook (Land Use Statistics) (2023-24)", "isPartOf": {"@type": "WebSite", "name": "How India Lives", "url": "https://howindialives.impactmojo.in"}, "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"}</script>
 <style>*{margin:0;padding:0;box-sizing:border-box}</style>
 <link href="/assets/site.css" rel="stylesheet">
 </head>
 <body>
+<div class="im-bar-slot" data-im-bar data-theme-key="im-theme" data-font-key="reading-font" data-font-class="dyslexic-font"><a href="https://www.impactmojo.in/">ImpactMojo</a></div>
 <div id="im-common-header"></div>
 <main class="mp">
   <nav class="crumb" aria-label="Breadcrumb"><a href="/index.html">Atlas</a> <span aria-hidden="true">/</span> <a id="pm-section" data-en="Environment" href="/index.html#environment">Environment</a></nav>
@@ -71,7 +73,7 @@
   <p>Need help setting out your story, what sets your work apart, the context, the return on investment and the projections? Pinpoint Ventures can help. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20howindialives.impactmojo.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20howindialives.impactmojo.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.</p>
 </footer>
 <script src="/assets/common-header.js" defer></script>
-<script src="/assets/dyslexia-font.js" data-accent="var(--im-accent)" data-radius="2px" defer></script>
+<script src="/assets/site-chrome/site-chrome.js" defer></script>
 <script>(function(){var HI={"title": "शुद्ध बोए गए क्षेत्र में सिंचित हिस्सा, 2023-24", "takeaway": "2023-24 के अनंतिम आँकड़ों के अनुसार भारत के शुद्ध बोए गए क्षेत्र का 59.3 प्रतिशत सिंचित है, जबकि 2022-23 में यह 56.4 प्रतिशत था। पुडुचेरी और पंजाब 100.0 प्रतिशत पर हैं, फिर हरियाणा (91.7), दिल्ली (89.3), उत्तर प्रदेश (83.4) और मध्य प्रदेश (81.5)। मिजोरम (6.1), सिक्किम (15.7) और असम (17.0) सबसे नीचे हैं। झारखंड में यह 22.1 प्रतिशत है, 10 प्रतिशत से कम नहीं।", "section": "पर्यावरण"};function a(){var h=window.IM&&IM.lang==="hi";["title","takeaway","section"].forEach(function(k){var e=document.getElementById("pm-"+k);if(!e||!HI[k])return;e.textContent=h?HI[k]:e.getAttribute("data-en");});document.documentElement.lang=h?"hi":"en";}window.addEventListener("im:langchange",a);if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",a);else a();})();</script>
 </body>
 </html>
