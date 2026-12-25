@@ -717,8 +717,8 @@ a.dash-card:hover .dash-name { text-decoration: underline; text-underline-offset
 .wa-share svg { fill: currentColor; }
 .wa-share:hover { background: var(--text-primary); color: var(--primary-bg); }
 .story-container { max-width: calc(var(--page) + 48px); padding-left: 24px; padding-right: 24px; }
-.story-container > * { max-width: 46rem; }
-.story-container > .story-map { max-width: 64rem; margin-left: 0; margin-right: 0; }
+.story-container > * { max-width: 46rem; margin-left: auto; margin-right: auto; }
+.story-container > .story-map { max-width: 64rem; margin-left: auto; margin-right: auto; }
 .story-container > .story-map .story-map-caption { margin-left: 0; margin-right: 0; max-width: 46rem; }
 .story-title-block { text-align: left; padding: 32px 0; border-bottom: var(--rule-strong); margin-bottom: 36px; }
 .story-title-block h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.05; }
@@ -764,6 +764,16 @@ a.dash-card:hover .dash-name { text-decoration: underline; text-underline-offset
 .limitation { background: none; border: 0; border-top: var(--rule); border-radius: 0; padding: 16px 0 4px; margin-bottom: 0; }
 .limitation h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 4px; }
 .limitation p { font-size: 1rem; margin-bottom: 12px; }
+/* On a wide screen each heading stands beside its text, so the page fills its width. */
+@media (min-width: 1000px) {
+    .content { display: grid; grid-template-columns: 17rem minmax(0, 1fr); column-gap: 56px; align-items: start; container-type: inline-size; }
+    .content > * { grid-column: 2; }
+    .content > h1, .content > .lead { grid-column: 1 / -1; }
+    .content > h2, .content h2:first-of-type { grid-column: 1; position: relative; border-top: 0; margin-top: 40px; }
+    .content > h2::before { content: ''; position: absolute; top: 0; left: 0; width: 100cqw; border-top: var(--rule-strong); }
+    .content > h2 + * { margin-top: 54px; }
+    .content > .table-scroll { max-width: none; }
+}
 .content > p[style] { background: none !important; border: 0 !important; border-top: var(--rule-strong) !important; border-radius: 0 !important; padding: 16px 0 0 !important; }
 
 /* ==========================================================================

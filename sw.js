@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hil-v67';
+const CACHE_NAME = 'hil-v69';
 const PRECACHE = [
     '/',
     '/index.html',
@@ -14,7 +14,9 @@ const PRECACHE = [
     '/assets/common-header.js',
     '/assets/site-chrome/site-chrome.css',
     '/assets/site-chrome/site-chrome.js',
+    '/assets/site-chrome/ga-load.js',
     '/assets/site-chrome/logo.png',
+    '/assets/site-chrome/favicon.png',
     'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap'
 ];
 
