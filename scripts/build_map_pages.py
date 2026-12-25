@@ -117,7 +117,7 @@ def page(m, interactive_id, prev=None, nxt=None):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{title} | How India Lives | ImpactMojo</title>
+<title>{title} | How India Lives</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="article">
@@ -223,7 +223,7 @@ def index_page(maps):
         blocks.append('<section id="%s"><h2>%s <small>%d maps</small></h2><ul>%s</ul></section>' % (esc(sec), esc(title), len(items), lis))
     return ("""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>All 258 maps | How India Lives | ImpactMojo</title>
+<title>All 258 maps | How India Lives</title>
 <meta name="description" content="A complete, browsable index of all 258 state-level maps of India across demography, health, gender, economy, education, environment and more.">
 <link rel="canonical" href="{base}/m/index.html">
 """ + HEAD_COMMON + """
