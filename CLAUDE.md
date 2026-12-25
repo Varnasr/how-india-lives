@@ -315,6 +315,10 @@ Edit the originals in the ImpactMojo repository, run
 - Log in always looks signed out here, because the session belongs to
   www.impactmojo.in.
 - `scripts/build_map_pages.py` writes the slot into every map page.
+- The site icons come from the same copy.
+- From 1000px a prose page (`.content`) is a grid: headings in a 17rem column and
+  their text beside them, with tables across both. Before 25 December 2026 the
+  text filled the left half of the page and left the rest blank.
 - The files are precached in `sw.js`. Raise `CACHE_NAME` after a sync, or a
   returning visitor keeps the old bar.
 - `scripts/check_data.py` fails if the slot, a file or the theme key
