@@ -27,6 +27,16 @@
    is invisible to scripts/check_design.py, so do not add one.
    ========================================================================== */
 
+/* Source Serif 4 (SIL OFL, assets/fonts/SourceSerif4-OFL.txt), the same files
+   the ImpactMojo libraries serve. Titles and reading text; Inter stays on
+   labels and controls. */
+@font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('/assets/fonts/source-serif-4-var-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('/assets/fonts/source-serif-4-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 /* ── Base ── */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
@@ -37,7 +47,7 @@ body {
     -webkit-font-smoothing: antialiased;
     font-feature-settings: "ss01", "cv11";
 }
-h1, h2, h3 { font-family: var(--font-text); letter-spacing: -0.02em; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--font-serif); letter-spacing: -0.015em; text-wrap: balance; }
 ::selection { background: var(--text-primary); color: var(--primary-bg); }
 :focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; border-radius: 0; }
 img { max-width: 100%; }
@@ -841,3 +851,29 @@ html:lang(hi) .im-logo-main { letter-spacing: -0.02em !important; }
 .rank-bar-row .rb-track { background: var(--secondary-bg); }
 /* A story opened on its own starts under the fixed bar, which is 60px tall. */
 .story-container { padding-top: 92px; }
+
+
+/* ==========================================================================
+   Serif type (Source Serif 4), as in ImpactLex, Dev Discourses and Dev Case
+   Studies. Declared last so it wins over the 800 weights and Inter display
+   settings above. Source Serif is declared 400 to 700, so heavier requests
+   would only be clamped. Hindi has no Source Serif glyphs, so it keeps the
+   sans stack.
+   ========================================================================== */
+.hero-text h1, .section-header h2, .map-card-lead h3, .state-profile-inner h2,
+.state-panel-header h2, .about-panel-header h2, .detail-panel-header h2,
+.page-head h1, .wrap > h1, .state-head h2, .story-index h1, .story-title-block h1,
+.content h1, .content h2, .mp h1, .collections-header h2, .map-card h3,
+.story-index-card h3, .limitation h3, .hero-spotlight-body h3, .collection-card h3 {
+    font-family: var(--font-serif); font-weight: 700; letter-spacing: -0.02em;
+}
+.hero-text h1, .page-head h1, .wrap > h1, .story-index h1, .story-title-block h1, .content h1, .mp h1 { letter-spacing: -0.025em; }
+.mp-lead, .mp-block p, .content p, .content li, .content .lead, .story-text, .story-subtitle,
+.hero-text .subtitle, .takeaway, .policy-note, .policy-preview, .lead, .ind-desc,
+.story-index-card p, .map-card p, .section-header p, .limitation p {
+    font-family: var(--font-serif);
+}
+html:lang(hi) { --font-serif: var(--font-text); }
+html:lang(hi) .im-logo-main { font-family: var(--font-text); }
+/* A link inside a sentence stays distinguishable now that the accent is ink. */
+.mp-block a, .content p a, .content li a, .story-text a, .lead a { text-decoration: underline; text-underline-offset: 0.2em; }
