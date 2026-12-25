@@ -29,10 +29,9 @@
     border-bottom: 1px solid var(--im-header-border);
 }
 .im-nav {
-    max-width: calc(var(--page, 1240px) + 48px);
-    margin: 0 auto;
+    max-width: none;
     height: 100%;
-    padding: 0 24px;
+    padding: 0 var(--im-edge, clamp(16px, 3vw, 48px));
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -84,6 +83,7 @@
     margin: 0; padding: 0;
     flex-wrap: nowrap;
     height: 100%;
+    margin-left: auto;
 }
 .im-links > li { position: relative; display: flex; align-items: center; }
 .im-links a {
@@ -185,9 +185,9 @@
     .im-logo-tagline { display: none; }
 }
 @media (max-width: 420px) {
-    .im-nav { padding: 0 12px; gap: 6px; }
+    .im-nav { gap: 6px; }
     .im-actions { gap: 5px; }
-    .im-mark { display: none; }
+    .im-mark { width: 28px; height: 28px; }
     .im-logo-main { font-size: 0.98rem; }
 }
 @media (max-width: 345px) {

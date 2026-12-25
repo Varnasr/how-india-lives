@@ -74,7 +74,7 @@
   --rule:         1px solid var(--border-color);
   --rule-strong:  2px solid var(--text-primary);
   --measure:      66ch;
-  --page:         1240px;
+  --page:         none;
 
   /* Short aliases. The generated map pages under m/ use these names; they are
      aliases rather than a second palette so the two cannot drift. */
@@ -127,7 +127,6 @@ html[data-theme="dark"] {
    alone fails WCAG 1.4.1. Measured here at 1.09:1 against the surrounding
    text, which is to say not distinguished at all without colour. */
 footer p a,
-.site-footer p a,
 .hero-text p a,
 .lead a,
 .src a {
