@@ -22,7 +22,7 @@
     // The year in review is in the bar for a limited time. After this date (the
     // last day it shows, India time) the link is left out and
     // scripts/check_data.py fails until this constant and the page are dealt with.
-    var YIR_UNTIL = '__YIR_UNTIL__';
+    var YIR_UNTIL = '2027-01-30';
     var YIR_LINK = { key: 'nav.yir', label: 'Year in review', href: '/year-in-review.html', match: ['year-in-review.html'] };
     if (YIR_UNTIL.charAt(0) === '_' || new Date().toISOString().slice(0, 10) <= YIR_UNTIL) LOCAL_LINKS.push(YIR_LINK);
 
